@@ -2,7 +2,7 @@
 
 <img src="./assets/h-about.svg" height="44" alt="About me">
 
-Hi, I'm **Ghibran**. I enjoy building web apps, working with data in Python, and making games on Roblox.
+Hi, I'm **Ghibran**. I’m a Computer Science undergrad who loves learning about data and technology.
 
 <img src="./assets/h-stack.svg" height="44" alt="Tech stack">
 
