@@ -4,15 +4,6 @@
 
 Hi, I'm **Ghibran**. I enjoy building web apps, working with data in Python, and making games on Roblox.
 
-<img src="./assets/h-projects.svg" height="44" alt="Featured projects">
-
-<p align="center">
-  <a href="https://github.com/Ghibran-nim/food-delivery-prediction"><img src="./assets/p1.svg" width="49%" alt="Food Delivery ML"></a>
-  <a href="https://github.com/Ghibran-nim/gorengan-24-jam-roblox"><img src="./assets/p2.svg" width="49%" alt="Gorengan 24 Jam"></a>
-  <a href="https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob"><img src="./assets/p3.svg" width="49%" alt="Sales Dashboard"></a>
-  <a href="https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas"><img src="./assets/p4.svg" width="49%" alt="ETL with Pandas"></a>
-</p>
-
 <img src="./assets/h-stack.svg" height="44" alt="Tech stack">
 
 ### Core Tech Stacks
