@@ -3,7 +3,7 @@
 I'm a Computer Science undergrad who loves learning about data. My field is **machine learning**.
 
 <!-- stats:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/messages-dark.svg"><img src="./assets/messages-light.svg" width="840" alt="[ You have entered the Star Stream. ] [ Exclusive attribute: Machine Learning. ] [ The constellation ‘Keeper of Green Squares’ has noticed a 3-day streak. ] [ 190 commits have been added to the story. ]"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/messages-dark.svg"><img src="./assets/messages-light.svg" width="840" alt="[ You have entered the Star Stream. ] [ Exclusive attribute: Machine Learning. ] [ The constellation ‘Keeper of Green Squares’ has noticed a 3-day streak. ] [ 191 commits have been added to the story. ]"></picture>
 
 ## Star Stream
 
@@ -11,7 +11,7 @@ Every star is a day of the last six months, higher when it was busier. Days with
 
 <a href="https://ghibran-nim.github.io/Ghibran-nim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sky-dark.svg"><img src="./assets/sky-light.svg" width="840" alt="Star chart of daily contributions, with streaks drawn as constellations"></picture></a>
 
-**190** commits. **3**-day streak, **8** at my best. **357** contributions in the last year.<br>
+**191** commits. **3**-day streak, **8** at my best. **358** contributions in the last year.<br>
 [Open the Star Stream](https://ghibran-nim.github.io/Ghibran-nim/) to read it day by day.
 
 ## Scenarios
@@ -111,7 +111,7 @@ Other scenarios: [SABANGDOR](https://github.com/Yannn610/self-ordering-system-sa
 <br>
 <table>
 <tr><th align="left">Month</th><th>Commits</th><th>Contributions</th><th>Active days</th></tr>
-<tr><td>December 2026</td><td align="right">23</td><td align="right">124</td><td align="right">16</td></tr>
+<tr><td>December 2026</td><td align="right">24</td><td align="right">125</td><td align="right">16</td></tr>
 <tr><td>November 2026</td><td align="right">36</td><td align="right">63</td><td align="right">18</td></tr>
 <tr><td>October 2026</td><td align="right">89</td><td align="right">142</td><td align="right">16</td></tr>
 <tr><td>September 2026</td><td align="right">35</td><td align="right">19</td><td align="right">4</td></tr>
@@ -123,6 +123,7 @@ Other scenarios: [SABANGDOR](https://github.com/Yannn610/self-ordering-system-sa
 <summary>Latest commits</summary>
 <br>
 <ul>
+<li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/f77d92f18aa6d4a3763a607b25e89829924b3823">Redesign profile around the Star Stream, with machine learning as the field</a><br><sub>Ghibran-nim, 30 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/b77d17af13363b4f30b0384a735e4ff45752de10">Rebuild profile with an Omniscient Reader&#39;s Viewpoint theme</a><br><sub>Ghibran-nim, 30 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/63648e9efb6c03f8c2eac974d5b74f8e8dbcb987">Rapikan antarmuka: bukti dan pembanding di samping keputusan</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 30 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/b09a2d0bd29b62e93e7e3d1d539bd3af0bf33fcc">Kembalikan agen ke Gemini</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
@@ -130,7 +131,6 @@ Other scenarios: [SABANGDOR](https://github.com/Yannn610/self-ordering-system-sa
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/7a280f87eb9037b15c8e68f46909fa1dd8c2ebf5">Tambahkan penghubung Supabase dan perketat akses tabel</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/6833b4e6d0d1528dea5e18a554dc7535c7c86f93">Rilis awal antiMBD (Makan Budget Diam-diam)</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction/commit/3e376362a0685741f63408aa342969779490a441">Add food delivery time estimation with linear regression and genetic algorithm</a><br><sub>Food-Delivery-Time-Prediction, 23 Dec 2026</sub></li>
-<li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/a8c1b7f5cd40f21a4df8bfe81fda97e8256bc62e">Update README.md</a><br><sub>Ghibran-nim, 13 Dec 2026</sub></li>
 </ul>
 </details>
 
