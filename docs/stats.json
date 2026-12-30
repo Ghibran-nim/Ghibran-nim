@@ -1,0 +1,3380 @@
+{
+ "user": "Ghibran-nim",
+ "today": "2026-12-30",
+ "since": "2025-12-10",
+ "totals": {
+  "commits": 192,
+  "contributionsLastYear": 351,
+  "activeDays": 57
+ },
+ "streak": {
+  "current": {
+   "days": 3,
+   "start": "2026-12-28",
+   "end": "2026-12-30"
+  },
+  "longest": {
+   "days": 8,
+   "start": "2026-12-19",
+   "end": "2026-12-26"
+  }
+ },
+ "languages": [
+  {
+   "name": "Python",
+   "repos": 6,
+   "bytes": 345641
+  },
+  {
+   "name": "HTML",
+   "repos": 6,
+   "bytes": 170891
+  },
+  {
+   "name": "JavaScript",
+   "repos": 3,
+   "bytes": 523124
+  },
+  {
+   "name": "CSS",
+   "repos": 3,
+   "bytes": 97307
+  },
+  {
+   "name": "Luau",
+   "repos": 1,
+   "bytes": 637654
+  },
+  {
+   "name": "PLpgSQL",
+   "repos": 1,
+   "bytes": 109729
+  },
+  {
+   "name": "Go",
+   "repos": 1,
+   "bytes": 10671
+  },
+  {
+   "name": "PowerShell",
+   "repos": 1,
+   "bytes": 1596
+  },
+  {
+   "name": "Dockerfile",
+   "repos": 1,
+   "bytes": 586
+  }
+ ],
+ "repos": [
+  {
+   "name": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-12-30",
+   "languages": {
+    "Python": 136758,
+    "JavaScript": 39539,
+    "CSS": 11980,
+    "PowerShell": 1596,
+    "HTML": 683,
+    "Dockerfile": 586
+   },
+   "commits": 5
+  },
+  {
+   "name": "Food-Delivery-Time-Prediction",
+   "url": "https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-12-23",
+   "languages": {
+    "Python": 33342
+   },
+   "commits": 1
+  },
+  {
+   "name": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-12-13",
+   "languages": {},
+   "commits": 14
+  },
+  {
+   "name": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi",
+   "description": null,
+   "fork": true,
+   "pushed": "2026-12-08",
+   "languages": {
+    "Python": 34394,
+    "Shell": 4628,
+    "Dockerfile": 1476
+   },
+   "commits": 49
+  },
+  {
+   "name": "FitLife-Health-Calculator",
+   "url": "https://github.com/Ghibran-nim/FitLife-Health-Calculator",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-12-01",
+   "languages": {
+    "HTML": 40312
+   },
+   "commits": 2
+  },
+  {
+   "name": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl",
+   "description": "A web-based application designed to streamline patient queue management and enable real-time prescription tracking.",
+   "fork": false,
+   "pushed": "2026-11-28",
+   "languages": {
+    "JavaScript": 468983,
+    "PLpgSQL": 109729,
+    "HTML": 87274,
+    "CSS": 72639
+   },
+   "commits": 82
+  },
+  {
+   "name": "gorengan-24-jam-roblox",
+   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-11-25",
+   "languages": {
+    "Luau": 637654
+   },
+   "commits": 3
+  },
+  {
+   "name": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-11-23",
+   "languages": {
+    "Python": 167077
+   },
+   "commits": 6
+  },
+  {
+   "name": "academic-learning-prototype",
+   "url": "https://github.com/Ghibran-nim/academic-learning-prototype",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-11-14",
+   "languages": {},
+   "commits": 3
+  },
+  {
+   "name": "CodingCamp-111126-anandhakaghibranmas",
+   "url": "https://github.com/Ghibran-nim/CodingCamp-111126-anandhakaghibranmas",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-11-12",
+   "languages": {
+    "JavaScript": 14602,
+    "CSS": 12688,
+    "HTML": 4420
+   },
+   "commits": 2
+  },
+  {
+   "name": "interactive-sales-dashboard-with-IBM-Bob",
+   "url": "https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob",
+   "description": "An interactive sales analytics dashboard built with HTML, Tailwind CSS, and Vanilla JS, using Chart.js for data visualization and PapaParse for CSV parsing. Developed with Bob AI Agent.",
+   "fork": false,
+   "pushed": "2026-11-12",
+   "languages": {},
+   "commits": 3
+  },
+  {
+   "name": "Project-Simple-ETL-with-Pandas",
+   "url": "https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas",
+   "description": "Proyek Data Engineering sederhana yang menerapkan proses ETL (Extract, Transform, Load) menggunakan library Pandas di Python untuk membersihkan, menstrukturkan, dan menstandarkan format data peserta hackathon.",
+   "fork": false,
+   "pushed": "2026-11-04",
+   "languages": {
+    "Python": 2424
+   },
+   "commits": 3
+  },
+  {
+   "name": "keamananSiber-Kriptografi",
+   "url": "https://github.com/Ghibran-nim/keamananSiber-Kriptografi",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-10-29",
+   "languages": {
+    "Python": 3267
+   },
+   "commits": 1
+  },
+  {
+   "name": "toko-pastri",
+   "url": "https://github.com/Ghibran-nim/toko-pastri",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-10-20",
+   "languages": {
+    "HTML": 587
+   },
+   "commits": 1
+  },
+  {
+   "name": "DVWA",
+   "url": "https://github.com/Ghibran-nim/DVWA",
+   "description": "Damn Vulnerable Web Application (DVWA)",
+   "fork": true,
+   "pushed": "2026-10-18",
+   "languages": {
+    "PHP": 410038,
+    "JavaScript": 23929,
+    "Hack": 15188,
+    "CSS": 7204,
+    "Python": 3662,
+    "Dockerfile": 1030
+   },
+   "commits": 0
+  },
+  {
+   "name": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-09-20",
+   "languages": {},
+   "commits": 9
+  },
+  {
+   "name": "superstore-data-analysis-with-postgresql",
+   "url": "https://github.com/Ghibran-nim/superstore-data-analysis-with-postgresql",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-09-20",
+   "languages": {},
+   "commits": 1
+  },
+  {
+   "name": "formatting-validating-data",
+   "url": "https://github.com/Ghibran-nim/formatting-validating-data",
+   "description": "Data formatting and validation project using Google Sheets",
+   "fork": false,
+   "pushed": "2026-08-15",
+   "languages": {},
+   "commits": 4
+  },
+  {
+   "name": "tes-github",
+   "url": "https://github.com/Ghibran-nim/tes-github",
+   "description": "learning about github",
+   "fork": false,
+   "pushed": "2026-08-15",
+   "languages": {},
+   "commits": 3
+  },
+  {
+   "name": "TUBES-Algoritma-Kompleksitas-Algoritma",
+   "url": "https://github.com/Ghibran-nim/TUBES-Algoritma-Kompleksitas-Algoritma",
+   "description": null,
+   "fork": false,
+   "pushed": "2025-12-27",
+   "languages": {
+    "HTML": 37615,
+    "Go": 10671,
+    "Python": 2773
+   },
+   "commits": 0
+  }
+ ],
+ "days": [
+  {
+   "date": "2025-12-10",
+   "count": 1
+  },
+  {
+   "date": "2025-12-11",
+   "count": 0
+  },
+  {
+   "date": "2025-12-12",
+   "count": 0
+  },
+  {
+   "date": "2025-12-13",
+   "count": 0
+  },
+  {
+   "date": "2025-12-14",
+   "count": 0
+  },
+  {
+   "date": "2025-12-15",
+   "count": 0
+  },
+  {
+   "date": "2025-12-16",
+   "count": 0
+  },
+  {
+   "date": "2025-12-17",
+   "count": 0
+  },
+  {
+   "date": "2025-12-18",
+   "count": 0
+  },
+  {
+   "date": "2025-12-19",
+   "count": 0
+  },
+  {
+   "date": "2025-12-20",
+   "count": 0
+  },
+  {
+   "date": "2025-12-21",
+   "count": 0
+  },
+  {
+   "date": "2025-12-22",
+   "count": 0
+  },
+  {
+   "date": "2025-12-23",
+   "count": 0
+  },
+  {
+   "date": "2025-12-24",
+   "count": 0
+  },
+  {
+   "date": "2025-12-25",
+   "count": 0
+  },
+  {
+   "date": "2025-12-26",
+   "count": 0
+  },
+  {
+   "date": "2025-12-27",
+   "count": 1
+  },
+  {
+   "date": "2025-12-28",
+   "count": 0
+  },
+  {
+   "date": "2025-12-29",
+   "count": 0
+  },
+  {
+   "date": "2025-12-30",
+   "count": 0
+  },
+  {
+   "date": "2025-12-31",
+   "count": 0
+  },
+  {
+   "date": "2026-01-01",
+   "count": 0
+  },
+  {
+   "date": "2026-01-02",
+   "count": 0
+  },
+  {
+   "date": "2026-01-03",
+   "count": 0
+  },
+  {
+   "date": "2026-01-04",
+   "count": 0
+  },
+  {
+   "date": "2026-01-05",
+   "count": 0
+  },
+  {
+   "date": "2026-01-06",
+   "count": 0
+  },
+  {
+   "date": "2026-01-07",
+   "count": 0
+  },
+  {
+   "date": "2026-01-08",
+   "count": 0
+  },
+  {
+   "date": "2026-01-09",
+   "count": 0
+  },
+  {
+   "date": "2026-01-10",
+   "count": 0
+  },
+  {
+   "date": "2026-01-11",
+   "count": 0
+  },
+  {
+   "date": "2026-01-12",
+   "count": 0
+  },
+  {
+   "date": "2026-01-13",
+   "count": 0
+  },
+  {
+   "date": "2026-01-14",
+   "count": 0
+  },
+  {
+   "date": "2026-01-15",
+   "count": 0
+  },
+  {
+   "date": "2026-01-16",
+   "count": 0
+  },
+  {
+   "date": "2026-01-17",
+   "count": 0
+  },
+  {
+   "date": "2026-01-18",
+   "count": 0
+  },
+  {
+   "date": "2026-01-19",
+   "count": 0
+  },
+  {
+   "date": "2026-01-20",
+   "count": 0
+  },
+  {
+   "date": "2026-01-21",
+   "count": 0
+  },
+  {
+   "date": "2026-01-22",
+   "count": 0
+  },
+  {
+   "date": "2026-01-23",
+   "count": 0
+  },
+  {
+   "date": "2026-01-24",
+   "count": 0
+  },
+  {
+   "date": "2026-01-25",
+   "count": 0
+  },
+  {
+   "date": "2026-01-26",
+   "count": 0
+  },
+  {
+   "date": "2026-01-27",
+   "count": 0
+  },
+  {
+   "date": "2026-01-28",
+   "count": 0
+  },
+  {
+   "date": "2026-01-29",
+   "count": 0
+  },
+  {
+   "date": "2026-01-30",
+   "count": 0
+  },
+  {
+   "date": "2026-01-31",
+   "count": 0
+  },
+  {
+   "date": "2026-02-01",
+   "count": 0
+  },
+  {
+   "date": "2026-02-02",
+   "count": 0
+  },
+  {
+   "date": "2026-02-03",
+   "count": 0
+  },
+  {
+   "date": "2026-02-04",
+   "count": 0
+  },
+  {
+   "date": "2026-02-05",
+   "count": 0
+  },
+  {
+   "date": "2026-02-06",
+   "count": 0
+  },
+  {
+   "date": "2026-02-07",
+   "count": 0
+  },
+  {
+   "date": "2026-02-08",
+   "count": 0
+  },
+  {
+   "date": "2026-02-09",
+   "count": 0
+  },
+  {
+   "date": "2026-02-10",
+   "count": 0
+  },
+  {
+   "date": "2026-02-11",
+   "count": 0
+  },
+  {
+   "date": "2026-02-12",
+   "count": 0
+  },
+  {
+   "date": "2026-02-13",
+   "count": 0
+  },
+  {
+   "date": "2026-02-14",
+   "count": 0
+  },
+  {
+   "date": "2026-02-15",
+   "count": 0
+  },
+  {
+   "date": "2026-02-16",
+   "count": 0
+  },
+  {
+   "date": "2026-02-17",
+   "count": 0
+  },
+  {
+   "date": "2026-02-18",
+   "count": 0
+  },
+  {
+   "date": "2026-02-19",
+   "count": 0
+  },
+  {
+   "date": "2026-02-20",
+   "count": 0
+  },
+  {
+   "date": "2026-02-21",
+   "count": 0
+  },
+  {
+   "date": "2026-02-22",
+   "count": 0
+  },
+  {
+   "date": "2026-02-23",
+   "count": 0
+  },
+  {
+   "date": "2026-02-24",
+   "count": 0
+  },
+  {
+   "date": "2026-02-25",
+   "count": 0
+  },
+  {
+   "date": "2026-02-26",
+   "count": 0
+  },
+  {
+   "date": "2026-02-27",
+   "count": 0
+  },
+  {
+   "date": "2026-02-28",
+   "count": 0
+  },
+  {
+   "date": "2026-03-01",
+   "count": 0
+  },
+  {
+   "date": "2026-03-02",
+   "count": 0
+  },
+  {
+   "date": "2026-03-03",
+   "count": 0
+  },
+  {
+   "date": "2026-03-04",
+   "count": 0
+  },
+  {
+   "date": "2026-03-05",
+   "count": 0
+  },
+  {
+   "date": "2026-03-06",
+   "count": 0
+  },
+  {
+   "date": "2026-03-07",
+   "count": 0
+  },
+  {
+   "date": "2026-03-08",
+   "count": 0
+  },
+  {
+   "date": "2026-03-09",
+   "count": 0
+  },
+  {
+   "date": "2026-03-10",
+   "count": 0
+  },
+  {
+   "date": "2026-03-11",
+   "count": 0
+  },
+  {
+   "date": "2026-03-12",
+   "count": 0
+  },
+  {
+   "date": "2026-03-13",
+   "count": 0
+  },
+  {
+   "date": "2026-03-14",
+   "count": 0
+  },
+  {
+   "date": "2026-03-15",
+   "count": 0
+  },
+  {
+   "date": "2026-03-16",
+   "count": 0
+  },
+  {
+   "date": "2026-03-17",
+   "count": 0
+  },
+  {
+   "date": "2026-03-18",
+   "count": 0
+  },
+  {
+   "date": "2026-03-19",
+   "count": 0
+  },
+  {
+   "date": "2026-03-20",
+   "count": 0
+  },
+  {
+   "date": "2026-03-21",
+   "count": 0
+  },
+  {
+   "date": "2026-03-22",
+   "count": 0
+  },
+  {
+   "date": "2026-03-23",
+   "count": 0
+  },
+  {
+   "date": "2026-03-24",
+   "count": 0
+  },
+  {
+   "date": "2026-03-25",
+   "count": 0
+  },
+  {
+   "date": "2026-03-26",
+   "count": 0
+  },
+  {
+   "date": "2026-03-27",
+   "count": 0
+  },
+  {
+   "date": "2026-03-28",
+   "count": 0
+  },
+  {
+   "date": "2026-03-29",
+   "count": 0
+  },
+  {
+   "date": "2026-03-30",
+   "count": 0
+  },
+  {
+   "date": "2026-03-31",
+   "count": 0
+  },
+  {
+   "date": "2026-04-01",
+   "count": 0
+  },
+  {
+   "date": "2026-04-02",
+   "count": 0
+  },
+  {
+   "date": "2026-04-03",
+   "count": 0
+  },
+  {
+   "date": "2026-04-04",
+   "count": 0
+  },
+  {
+   "date": "2026-04-05",
+   "count": 0
+  },
+  {
+   "date": "2026-04-06",
+   "count": 0
+  },
+  {
+   "date": "2026-04-07",
+   "count": 0
+  },
+  {
+   "date": "2026-04-08",
+   "count": 0
+  },
+  {
+   "date": "2026-04-09",
+   "count": 0
+  },
+  {
+   "date": "2026-04-10",
+   "count": 0
+  },
+  {
+   "date": "2026-04-11",
+   "count": 0
+  },
+  {
+   "date": "2026-04-12",
+   "count": 0
+  },
+  {
+   "date": "2026-04-13",
+   "count": 0
+  },
+  {
+   "date": "2026-04-14",
+   "count": 0
+  },
+  {
+   "date": "2026-04-15",
+   "count": 0
+  },
+  {
+   "date": "2026-04-16",
+   "count": 0
+  },
+  {
+   "date": "2026-04-17",
+   "count": 0
+  },
+  {
+   "date": "2026-04-18",
+   "count": 0
+  },
+  {
+   "date": "2026-04-19",
+   "count": 0
+  },
+  {
+   "date": "2026-04-20",
+   "count": 0
+  },
+  {
+   "date": "2026-04-21",
+   "count": 0
+  },
+  {
+   "date": "2026-04-22",
+   "count": 0
+  },
+  {
+   "date": "2026-04-23",
+   "count": 0
+  },
+  {
+   "date": "2026-04-24",
+   "count": 0
+  },
+  {
+   "date": "2026-04-25",
+   "count": 0
+  },
+  {
+   "date": "2026-04-26",
+   "count": 0
+  },
+  {
+   "date": "2026-04-27",
+   "count": 0
+  },
+  {
+   "date": "2026-04-28",
+   "count": 0
+  },
+  {
+   "date": "2026-04-29",
+   "count": 0
+  },
+  {
+   "date": "2026-04-30",
+   "count": 0
+  },
+  {
+   "date": "2026-05-01",
+   "count": 0
+  },
+  {
+   "date": "2026-05-02",
+   "count": 0
+  },
+  {
+   "date": "2026-05-03",
+   "count": 0
+  },
+  {
+   "date": "2026-05-04",
+   "count": 0
+  },
+  {
+   "date": "2026-05-05",
+   "count": 0
+  },
+  {
+   "date": "2026-05-06",
+   "count": 0
+  },
+  {
+   "date": "2026-05-07",
+   "count": 0
+  },
+  {
+   "date": "2026-05-08",
+   "count": 0
+  },
+  {
+   "date": "2026-05-09",
+   "count": 0
+  },
+  {
+   "date": "2026-05-10",
+   "count": 0
+  },
+  {
+   "date": "2026-05-11",
+   "count": 0
+  },
+  {
+   "date": "2026-05-12",
+   "count": 0
+  },
+  {
+   "date": "2026-05-13",
+   "count": 0
+  },
+  {
+   "date": "2026-05-14",
+   "count": 0
+  },
+  {
+   "date": "2026-05-15",
+   "count": 0
+  },
+  {
+   "date": "2026-05-16",
+   "count": 0
+  },
+  {
+   "date": "2026-05-17",
+   "count": 0
+  },
+  {
+   "date": "2026-05-18",
+   "count": 0
+  },
+  {
+   "date": "2026-05-19",
+   "count": 0
+  },
+  {
+   "date": "2026-05-20",
+   "count": 0
+  },
+  {
+   "date": "2026-05-21",
+   "count": 0
+  },
+  {
+   "date": "2026-05-22",
+   "count": 0
+  },
+  {
+   "date": "2026-05-23",
+   "count": 0
+  },
+  {
+   "date": "2026-05-24",
+   "count": 0
+  },
+  {
+   "date": "2026-05-25",
+   "count": 0
+  },
+  {
+   "date": "2026-05-26",
+   "count": 0
+  },
+  {
+   "date": "2026-05-27",
+   "count": 0
+  },
+  {
+   "date": "2026-05-28",
+   "count": 0
+  },
+  {
+   "date": "2026-05-29",
+   "count": 0
+  },
+  {
+   "date": "2026-05-30",
+   "count": 0
+  },
+  {
+   "date": "2026-05-31",
+   "count": 0
+  },
+  {
+   "date": "2026-06-01",
+   "count": 0
+  },
+  {
+   "date": "2026-06-02",
+   "count": 0
+  },
+  {
+   "date": "2026-06-03",
+   "count": 0
+  },
+  {
+   "date": "2026-06-04",
+   "count": 0
+  },
+  {
+   "date": "2026-06-05",
+   "count": 0
+  },
+  {
+   "date": "2026-06-06",
+   "count": 0
+  },
+  {
+   "date": "2026-06-07",
+   "count": 0
+  },
+  {
+   "date": "2026-06-08",
+   "count": 0
+  },
+  {
+   "date": "2026-06-09",
+   "count": 0
+  },
+  {
+   "date": "2026-06-10",
+   "count": 0
+  },
+  {
+   "date": "2026-06-11",
+   "count": 0
+  },
+  {
+   "date": "2026-06-12",
+   "count": 0
+  },
+  {
+   "date": "2026-06-13",
+   "count": 0
+  },
+  {
+   "date": "2026-06-14",
+   "count": 0
+  },
+  {
+   "date": "2026-06-15",
+   "count": 0
+  },
+  {
+   "date": "2026-06-16",
+   "count": 0
+  },
+  {
+   "date": "2026-06-17",
+   "count": 0
+  },
+  {
+   "date": "2026-06-18",
+   "count": 0
+  },
+  {
+   "date": "2026-06-19",
+   "count": 0
+  },
+  {
+   "date": "2026-06-20",
+   "count": 0
+  },
+  {
+   "date": "2026-06-21",
+   "count": 0
+  },
+  {
+   "date": "2026-06-22",
+   "count": 0
+  },
+  {
+   "date": "2026-06-23",
+   "count": 0
+  },
+  {
+   "date": "2026-06-24",
+   "count": 0
+  },
+  {
+   "date": "2026-06-25",
+   "count": 0
+  },
+  {
+   "date": "2026-06-26",
+   "count": 0
+  },
+  {
+   "date": "2026-06-27",
+   "count": 0
+  },
+  {
+   "date": "2026-06-28",
+   "count": 0
+  },
+  {
+   "date": "2026-06-29",
+   "count": 0
+  },
+  {
+   "date": "2026-06-30",
+   "count": 0
+  },
+  {
+   "date": "2026-07-01",
+   "count": 0
+  },
+  {
+   "date": "2026-07-02",
+   "count": 0
+  },
+  {
+   "date": "2026-07-03",
+   "count": 0
+  },
+  {
+   "date": "2026-07-04",
+   "count": 0
+  },
+  {
+   "date": "2026-07-05",
+   "count": 0
+  },
+  {
+   "date": "2026-07-06",
+   "count": 0
+  },
+  {
+   "date": "2026-07-07",
+   "count": 0
+  },
+  {
+   "date": "2026-07-08",
+   "count": 0
+  },
+  {
+   "date": "2026-07-09",
+   "count": 0
+  },
+  {
+   "date": "2026-07-10",
+   "count": 0
+  },
+  {
+   "date": "2026-07-11",
+   "count": 0
+  },
+  {
+   "date": "2026-07-12",
+   "count": 0
+  },
+  {
+   "date": "2026-07-13",
+   "count": 0
+  },
+  {
+   "date": "2026-07-14",
+   "count": 0
+  },
+  {
+   "date": "2026-07-15",
+   "count": 0
+  },
+  {
+   "date": "2026-07-16",
+   "count": 0
+  },
+  {
+   "date": "2026-07-17",
+   "count": 0
+  },
+  {
+   "date": "2026-07-18",
+   "count": 0
+  },
+  {
+   "date": "2026-07-19",
+   "count": 0
+  },
+  {
+   "date": "2026-07-20",
+   "count": 0
+  },
+  {
+   "date": "2026-07-21",
+   "count": 0
+  },
+  {
+   "date": "2026-07-22",
+   "count": 0
+  },
+  {
+   "date": "2026-07-23",
+   "count": 0
+  },
+  {
+   "date": "2026-07-24",
+   "count": 0
+  },
+  {
+   "date": "2026-07-25",
+   "count": 0
+  },
+  {
+   "date": "2026-07-26",
+   "count": 0
+  },
+  {
+   "date": "2026-07-27",
+   "count": 0
+  },
+  {
+   "date": "2026-07-28",
+   "count": 0
+  },
+  {
+   "date": "2026-07-29",
+   "count": 0
+  },
+  {
+   "date": "2026-07-30",
+   "count": 0
+  },
+  {
+   "date": "2026-07-31",
+   "count": 0
+  },
+  {
+   "date": "2026-08-01",
+   "count": 0
+  },
+  {
+   "date": "2026-08-02",
+   "count": 0
+  },
+  {
+   "date": "2026-08-03",
+   "count": 0
+  },
+  {
+   "date": "2026-08-04",
+   "count": 0
+  },
+  {
+   "date": "2026-08-05",
+   "count": 0
+  },
+  {
+   "date": "2026-08-06",
+   "count": 0
+  },
+  {
+   "date": "2026-08-07",
+   "count": 0
+  },
+  {
+   "date": "2026-08-08",
+   "count": 0
+  },
+  {
+   "date": "2026-08-09",
+   "count": 0
+  },
+  {
+   "date": "2026-08-10",
+   "count": 0
+  },
+  {
+   "date": "2026-08-11",
+   "count": 0
+  },
+  {
+   "date": "2026-08-12",
+   "count": 0
+  },
+  {
+   "date": "2026-08-13",
+   "count": 0
+  },
+  {
+   "date": "2026-08-14",
+   "count": 0
+  },
+  {
+   "date": "2026-08-15",
+   "count": 9
+  },
+  {
+   "date": "2026-08-16",
+   "count": 0
+  },
+  {
+   "date": "2026-08-17",
+   "count": 0
+  },
+  {
+   "date": "2026-08-18",
+   "count": 0
+  },
+  {
+   "date": "2026-08-19",
+   "count": 0
+  },
+  {
+   "date": "2026-08-20",
+   "count": 0
+  },
+  {
+   "date": "2026-08-21",
+   "count": 0
+  },
+  {
+   "date": "2026-08-22",
+   "count": 0
+  },
+  {
+   "date": "2026-08-23",
+   "count": 0
+  },
+  {
+   "date": "2026-08-24",
+   "count": 0
+  },
+  {
+   "date": "2026-08-25",
+   "count": 0
+  },
+  {
+   "date": "2026-08-26",
+   "count": 0
+  },
+  {
+   "date": "2026-08-27",
+   "count": 0
+  },
+  {
+   "date": "2026-08-28",
+   "count": 0
+  },
+  {
+   "date": "2026-08-29",
+   "count": 0
+  },
+  {
+   "date": "2026-08-30",
+   "count": 0
+  },
+  {
+   "date": "2026-08-31",
+   "count": 0
+  },
+  {
+   "date": "2026-09-01",
+   "count": 0
+  },
+  {
+   "date": "2026-09-02",
+   "count": 0
+  },
+  {
+   "date": "2026-09-03",
+   "count": 0
+  },
+  {
+   "date": "2026-09-04",
+   "count": 0
+  },
+  {
+   "date": "2026-09-05",
+   "count": 0
+  },
+  {
+   "date": "2026-09-06",
+   "count": 0
+  },
+  {
+   "date": "2026-09-07",
+   "count": 0
+  },
+  {
+   "date": "2026-09-08",
+   "count": 0
+  },
+  {
+   "date": "2026-09-09",
+   "count": 0
+  },
+  {
+   "date": "2026-09-10",
+   "count": 0
+  },
+  {
+   "date": "2026-09-11",
+   "count": 0
+  },
+  {
+   "date": "2026-09-12",
+   "count": 0
+  },
+  {
+   "date": "2026-09-13",
+   "count": 0
+  },
+  {
+   "date": "2026-09-14",
+   "count": 0
+  },
+  {
+   "date": "2026-09-15",
+   "count": 0
+  },
+  {
+   "date": "2026-09-16",
+   "count": 0
+  },
+  {
+   "date": "2026-09-17",
+   "count": 0
+  },
+  {
+   "date": "2026-09-18",
+   "count": 1
+  },
+  {
+   "date": "2026-09-19",
+   "count": 0
+  },
+  {
+   "date": "2026-09-20",
+   "count": 12
+  },
+  {
+   "date": "2026-09-21",
+   "count": 0
+  },
+  {
+   "date": "2026-09-22",
+   "count": 0
+  },
+  {
+   "date": "2026-09-23",
+   "count": 3
+  },
+  {
+   "date": "2026-09-24",
+   "count": 0
+  },
+  {
+   "date": "2026-09-25",
+   "count": 0
+  },
+  {
+   "date": "2026-09-26",
+   "count": 0
+  },
+  {
+   "date": "2026-09-27",
+   "count": 3
+  },
+  {
+   "date": "2026-09-28",
+   "count": 0
+  },
+  {
+   "date": "2026-09-29",
+   "count": 0
+  },
+  {
+   "date": "2026-09-30",
+   "count": 0
+  },
+  {
+   "date": "2026-10-01",
+   "count": 0
+  },
+  {
+   "date": "2026-10-02",
+   "count": 0
+  },
+  {
+   "date": "2026-10-03",
+   "count": 0
+  },
+  {
+   "date": "2026-10-04",
+   "count": 0
+  },
+  {
+   "date": "2026-10-05",
+   "count": 0
+  },
+  {
+   "date": "2026-10-06",
+   "count": 0
+  },
+  {
+   "date": "2026-10-07",
+   "count": 0
+  },
+  {
+   "date": "2026-10-08",
+   "count": 0
+  },
+  {
+   "date": "2026-10-09",
+   "count": 0
+  },
+  {
+   "date": "2026-10-10",
+   "count": 4
+  },
+  {
+   "date": "2026-10-11",
+   "count": 14
+  },
+  {
+   "date": "2026-10-12",
+   "count": 2
+  },
+  {
+   "date": "2026-10-13",
+   "count": 4
+  },
+  {
+   "date": "2026-10-14",
+   "count": 0
+  },
+  {
+   "date": "2026-10-15",
+   "count": 5
+  },
+  {
+   "date": "2026-10-16",
+   "count": 16
+  },
+  {
+   "date": "2026-10-17",
+   "count": 24
+  },
+  {
+   "date": "2026-10-18",
+   "count": 18
+  },
+  {
+   "date": "2026-10-19",
+   "count": 27
+  },
+  {
+   "date": "2026-10-20",
+   "count": 2
+  },
+  {
+   "date": "2026-10-21",
+   "count": 8
+  },
+  {
+   "date": "2026-10-22",
+   "count": 0
+  },
+  {
+   "date": "2026-10-23",
+   "count": 0
+  },
+  {
+   "date": "2026-10-24",
+   "count": 6
+  },
+  {
+   "date": "2026-10-25",
+   "count": 0
+  },
+  {
+   "date": "2026-10-26",
+   "count": 0
+  },
+  {
+   "date": "2026-10-27",
+   "count": 4
+  },
+  {
+   "date": "2026-10-28",
+   "count": 0
+  },
+  {
+   "date": "2026-10-29",
+   "count": 2
+  },
+  {
+   "date": "2026-10-30",
+   "count": 3
+  },
+  {
+   "date": "2026-10-31",
+   "count": 3
+  },
+  {
+   "date": "2026-11-01",
+   "count": 0
+  },
+  {
+   "date": "2026-11-02",
+   "count": 0
+  },
+  {
+   "date": "2026-11-03",
+   "count": 0
+  },
+  {
+   "date": "2026-11-04",
+   "count": 4
+  },
+  {
+   "date": "2026-11-05",
+   "count": 0
+  },
+  {
+   "date": "2026-11-06",
+   "count": 0
+  },
+  {
+   "date": "2026-11-07",
+   "count": 8
+  },
+  {
+   "date": "2026-11-08",
+   "count": 5
+  },
+  {
+   "date": "2026-11-09",
+   "count": 0
+  },
+  {
+   "date": "2026-11-10",
+   "count": 1
+  },
+  {
+   "date": "2026-11-11",
+   "count": 0
+  },
+  {
+   "date": "2026-11-12",
+   "count": 4
+  },
+  {
+   "date": "2026-11-13",
+   "count": 4
+  },
+  {
+   "date": "2026-11-14",
+   "count": 1
+  },
+  {
+   "date": "2026-11-15",
+   "count": 1
+  },
+  {
+   "date": "2026-11-16",
+   "count": 2
+  },
+  {
+   "date": "2026-11-17",
+   "count": 2
+  },
+  {
+   "date": "2026-11-18",
+   "count": 0
+  },
+  {
+   "date": "2026-11-19",
+   "count": 0
+  },
+  {
+   "date": "2026-11-20",
+   "count": 1
+  },
+  {
+   "date": "2026-11-21",
+   "count": 0
+  },
+  {
+   "date": "2026-11-22",
+   "count": 7
+  },
+  {
+   "date": "2026-11-23",
+   "count": 3
+  },
+  {
+   "date": "2026-11-24",
+   "count": 9
+  },
+  {
+   "date": "2026-11-25",
+   "count": 3
+  },
+  {
+   "date": "2026-11-26",
+   "count": 0
+  },
+  {
+   "date": "2026-11-27",
+   "count": 3
+  },
+  {
+   "date": "2026-11-28",
+   "count": 4
+  },
+  {
+   "date": "2026-11-29",
+   "count": 1
+  },
+  {
+   "date": "2026-11-30",
+   "count": 0
+  },
+  {
+   "date": "2026-12-01",
+   "count": 5
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0
+  },
+  {
+   "date": "2026-12-03",
+   "count": 0
+  },
+  {
+   "date": "2026-12-04",
+   "count": 0
+  },
+  {
+   "date": "2026-12-05",
+   "count": 0
+  },
+  {
+   "date": "2026-12-06",
+   "count": 2
+  },
+  {
+   "date": "2026-12-07",
+   "count": 0
+  },
+  {
+   "date": "2026-12-08",
+   "count": 0
+  },
+  {
+   "date": "2026-12-09",
+   "count": 1
+  },
+  {
+   "date": "2026-12-10",
+   "count": 0
+  },
+  {
+   "date": "2026-12-11",
+   "count": 3
+  },
+  {
+   "date": "2026-12-12",
+   "count": 0
+  },
+  {
+   "date": "2026-12-13",
+   "count": 5
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
+  },
+  {
+   "date": "2026-12-15",
+   "count": 0
+  },
+  {
+   "date": "2026-12-16",
+   "count": 0
+  },
+  {
+   "date": "2026-12-17",
+   "count": 0
+  },
+  {
+   "date": "2026-12-18",
+   "count": 0
+  },
+  {
+   "date": "2026-12-19",
+   "count": 2
+  },
+  {
+   "date": "2026-12-20",
+   "count": 12
+  },
+  {
+   "date": "2026-12-21",
+   "count": 10
+  },
+  {
+   "date": "2026-12-22",
+   "count": 12
+  },
+  {
+   "date": "2026-12-23",
+   "count": 5
+  },
+  {
+   "date": "2026-12-24",
+   "count": 33
+  },
+  {
+   "date": "2026-12-25",
+   "count": 17
+  },
+  {
+   "date": "2026-12-26",
+   "count": 5
+  },
+  {
+   "date": "2026-12-27",
+   "count": 0
+  },
+  {
+   "date": "2026-12-28",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "count": 3
+  },
+  {
+   "date": "2026-12-30",
+   "count": 1
+  }
+ ],
+ "commits": [
+  {
+   "sha": "63648e9efb6c03f8c2eac974d5b74f8e8dbcb987",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/63648e9efb6c03f8c2eac974d5b74f8e8dbcb987",
+   "at": "2026-12-30T05:09:57Z",
+   "date": "2026-12-30",
+   "message": "Rapikan antarmuka: bukti dan pembanding di samping keputusan"
+  },
+  {
+   "sha": "b09a2d0bd29b62e93e7e3d1d539bd3af0bf33fcc",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/b09a2d0bd29b62e93e7e3d1d539bd3af0bf33fcc",
+   "at": "2026-12-26T10:00:18Z",
+   "date": "2026-12-26",
+   "message": "Kembalikan agen ke Gemini"
+  },
+  {
+   "sha": "aa5885df86fa778ae5d826a1425caccf1f31b351",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/aa5885df86fa778ae5d826a1425caccf1f31b351",
+   "at": "2026-12-26T09:54:39Z",
+   "date": "2026-12-26",
+   "message": "Ganti Gemini dengan model agen yang dilatih sendiri"
+  },
+  {
+   "sha": "7a280f87eb9037b15c8e68f46909fa1dd8c2ebf5",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/7a280f87eb9037b15c8e68f46909fa1dd8c2ebf5",
+   "at": "2026-12-26T09:46:44Z",
+   "date": "2026-12-26",
+   "message": "Tambahkan penghubung Supabase dan perketat akses tabel"
+  },
+  {
+   "sha": "6833b4e6d0d1528dea5e18a554dc7535c7c86f93",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/6833b4e6d0d1528dea5e18a554dc7535c7c86f93",
+   "at": "2026-12-26T09:39:40Z",
+   "date": "2026-12-26",
+   "message": "Rilis awal antiMBD (Makan Budget Diam-diam)"
+  },
+  {
+   "sha": "3e376362a0685741f63408aa342969779490a441",
+   "repo": "Food-Delivery-Time-Prediction",
+   "url": "https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction/commit/3e376362a0685741f63408aa342969779490a441",
+   "at": "2026-12-23T14:51:58Z",
+   "date": "2026-12-23",
+   "message": "Add food delivery time estimation with linear regression and genetic algorithm"
+  },
+  {
+   "sha": "a8c1b7f5cd40f21a4df8bfe81fda97e8256bc62e",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/a8c1b7f5cd40f21a4df8bfe81fda97e8256bc62e",
+   "at": "2026-12-13T09:09:53Z",
+   "date": "2026-12-13",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "4b35d455e956f634140f51bf2dfb941f10ce91e4",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/4b35d455e956f634140f51bf2dfb941f10ce91e4",
+   "at": "2026-12-13T05:49:05Z",
+   "date": "2026-12-13",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "ee48a4554eae244658e9bbfb614e7b906fc7541e",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/ee48a4554eae244658e9bbfb614e7b906fc7541e",
+   "at": "2026-12-13T05:37:44Z",
+   "date": "2026-12-13",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "7d6f2329aa097cfeb15ad6e1f44d99d5a01259dc",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/7d6f2329aa097cfeb15ad6e1f44d99d5a01259dc",
+   "at": "2026-12-13T05:37:34Z",
+   "date": "2026-12-13",
+   "message": "Add profile README and assets"
+  },
+  {
+   "sha": "1b961f452e829ec77f2d7fa4e8d77860da3681b3",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/1b961f452e829ec77f2d7fa4e8d77860da3681b3",
+   "at": "2026-12-08T15:22:48Z",
+   "date": "2026-12-08",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "8af74c2e115cdb7f79a0c747d155ffdad6108710",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/8af74c2e115cdb7f79a0c747d155ffdad6108710",
+   "at": "2026-12-08T14:49:10Z",
+   "date": "2026-12-08",
+   "message": "Enhance provision script for automated backup"
+  },
+  {
+   "sha": "b1d3f4097c272f0344b2747c68b12eca10e1e071",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/b1d3f4097c272f0344b2747c68b12eca10e1e071",
+   "at": "2026-12-08T14:48:49Z",
+   "date": "2026-12-08",
+   "message": "Update Dockerfile"
+  },
+  {
+   "sha": "864b3ceaf03eb4a9bf9e482a2bc5f010125afed9",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/864b3ceaf03eb4a9bf9e482a2bc5f010125afed9",
+   "at": "2026-12-08T14:35:06Z",
+   "date": "2026-12-08",
+   "message": "Update provision.sh"
+  },
+  {
+   "sha": "b4f1d8fa60394bfaa2ab4acc61606bce64e70d48",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/b4f1d8fa60394bfaa2ab4acc61606bce64e70d48",
+   "at": "2026-12-01T15:24:51Z",
+   "date": "2026-12-01",
+   "message": "Update JURNAL.md with AI tool usage details"
+  },
+  {
+   "sha": "300cfa66b2b8aa2aae1532eee1d61ba7f485cf5d",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/300cfa66b2b8aa2aae1532eee1d61ba7f485cf5d",
+   "at": "2026-12-01T15:24:07Z",
+   "date": "2026-12-01",
+   "message": "Revise JURNAL.md with load test findings"
+  },
+  {
+   "sha": "7dec377539e9bce1a33d449c6a6fa89ccd550208",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/7dec377539e9bce1a33d449c6a6fa89ccd550208",
+   "at": "2026-12-01T15:21:46Z",
+   "date": "2026-12-01",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "57c8c60ae44ac8d82cccc38e5d64c9266d165d0e",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/57c8c60ae44ac8d82cccc38e5d64c9266d165d0e",
+   "at": "2026-12-01T15:00:39Z",
+   "date": "2026-12-01",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "cb8bf8c9135ffbf334239763a501c370ed2eb2ed",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/cb8bf8c9135ffbf334239763a501c370ed2eb2ed",
+   "at": "2026-12-01T14:59:38Z",
+   "date": "2026-12-01",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "e7eea26734b02c678931a70bb7c32708965372d9",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/e7eea26734b02c678931a70bb7c32708965372d9",
+   "at": "2026-12-01T14:35:18Z",
+   "date": "2026-12-01",
+   "message": "bukti"
+  },
+  {
+   "sha": "78acfefdea6aa2dff2c4a25a5856c3cb86fe364a",
+   "repo": "FitLife-Health-Calculator",
+   "url": "https://github.com/Ghibran-nim/FitLife-Health-Calculator/commit/78acfefdea6aa2dff2c4a25a5856c3cb86fe364a",
+   "at": "2026-12-01T12:47:57Z",
+   "date": "2026-12-01",
+   "message": "Create README.md"
+  },
+  {
+   "sha": "72cda6292d23d5112f5c773d549a0e487e4b5aed",
+   "repo": "FitLife-Health-Calculator",
+   "url": "https://github.com/Ghibran-nim/FitLife-Health-Calculator/commit/72cda6292d23d5112f5c773d549a0e487e4b5aed",
+   "at": "2026-12-01T12:46:12Z",
+   "date": "2026-12-01",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "bf5e9afc4852659172e8b0467a5e4318bad74717",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/bf5e9afc4852659172e8b0467a5e4318bad74717",
+   "at": "2026-11-28T15:05:10Z",
+   "date": "2026-11-28",
+   "message": "feat: implementasi fitur Rilis 2-5, migrasi DB v2, uji regresi, dan pembaruan SKPL Revisi C"
+  },
+  {
+   "sha": "ed922da46318d6c17cda5334ba6b8fafd95a4acb",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ed922da46318d6c17cda5334ba6b8fafd95a4acb",
+   "at": "2026-11-25T05:28:59Z",
+   "date": "2026-11-25",
+   "message": "redesign and update security"
+  },
+  {
+   "sha": "f2b5599ab9446ce01e50af704127bf4ae911180f",
+   "repo": "gorengan-24-jam-roblox",
+   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/f2b5599ab9446ce01e50af704127bf4ae911180f",
+   "at": "2026-11-25T03:55:46Z",
+   "date": "2026-11-25",
+   "message": "update"
+  },
+  {
+   "sha": "36ab2f0196027629a02556d4624c58cea976ce1f",
+   "repo": "gorengan-24-jam-roblox",
+   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/36ab2f0196027629a02556d4624c58cea976ce1f",
+   "at": "2026-11-25T02:10:39Z",
+   "date": "2026-11-25",
+   "message": "update"
+  },
+  {
+   "sha": "fe3bcf6977b55a24edf13a6eef854f88fa63979d",
+   "repo": "gorengan-24-jam-roblox",
+   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/fe3bcf6977b55a24edf13a6eef854f88fa63979d",
+   "at": "2026-11-24T16:16:05Z",
+   "date": "2026-11-24",
+   "message": "feat: rebuild project architecture and 3D city map"
+  },
+  {
+   "sha": "99614976b755073004e118274e367be8b4e224c3",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/99614976b755073004e118274e367be8b4e224c3",
+   "at": "2026-11-23T13:05:48Z",
+   "date": "2026-11-23",
+   "message": "fix the layout"
+  },
+  {
+   "sha": "2a9aabfd42aea777e69af6c4e4f9d9d10a9e5637",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/2a9aabfd42aea777e69af6c4e4f9d9d10a9e5637",
+   "at": "2026-11-23T07:20:22Z",
+   "date": "2026-11-23",
+   "message": "update"
+  },
+  {
+   "sha": "2186a46ea20da48401c447e80bacc408f5f55714",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/2186a46ea20da48401c447e80bacc408f5f55714",
+   "at": "2026-11-23T01:09:30Z",
+   "date": "2026-11-23",
+   "message": "fix ui"
+  },
+  {
+   "sha": "a916638a03789116a0464d51646f864cd4f17ee8",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/a916638a03789116a0464d51646f864cd4f17ee8",
+   "at": "2026-11-22T01:07:54Z",
+   "date": "2026-11-22",
+   "message": "perbaikan confusion matrix"
+  },
+  {
+   "sha": "0a4aea19bec3d9b28321d32a73ecd79199e640ef",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/0a4aea19bec3d9b28321d32a73ecd79199e640ef",
+   "at": "2026-11-22T00:46:11Z",
+   "date": "2026-11-22",
+   "message": "Menambahkan dataset Food_Delivery_Times.csv"
+  },
+  {
+   "sha": "9e63ad02db0fb2a2946401907ed9c3462894abef",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/9e63ad02db0fb2a2946401907ed9c3462894abef",
+   "at": "2026-11-22T00:39:47Z",
+   "date": "2026-11-22",
+   "message": "Update classification category formatting in README"
+  },
+  {
+   "sha": "88b03f17f40e285186986be84924216452cf48c4",
+   "repo": "food-delivery-prediction",
+   "url": "https://github.com/Ghibran-nim/food-delivery-prediction/commit/88b03f17f40e285186986be84924216452cf48c4",
+   "at": "2026-11-22T00:37:14Z",
+   "date": "2026-11-22",
+   "message": "Initial commit"
+  },
+  {
+   "sha": "6cf58af4d946fcef2447852acd47a26b0bb0ecc3",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/6cf58af4d946fcef2447852acd47a26b0bb0ecc3",
+   "at": "2026-11-21T17:25:46Z",
+   "date": "2026-11-22",
+   "message": "chore: ignore agents folder"
+  },
+  {
+   "sha": "b30e54bf1c86da46e8eb8b18851759f9dbd78881",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/b30e54bf1c86da46e8eb8b18851759f9dbd78881",
+   "at": "2026-11-21T17:23:57Z",
+   "date": "2026-11-22",
+   "message": "update the px"
+  },
+  {
+   "sha": "64e90a47d68e2cbf17317f802a32013cb0d33cb9",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/64e90a47d68e2cbf17317f802a32013cb0d33cb9",
+   "at": "2026-11-17T12:27:23Z",
+   "date": "2026-11-17",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "31bb80424f0b315c4816234f62c6eca51e93e835",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/31bb80424f0b315c4816234f62c6eca51e93e835",
+   "at": "2026-11-17T11:38:15Z",
+   "date": "2026-11-17",
+   "message": "soal opsional"
+  },
+  {
+   "sha": "b6fa43f585a661121dd3cee3800951bddfa60492",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/b6fa43f585a661121dd3cee3800951bddfa60492",
+   "at": "2026-11-17T10:06:01Z",
+   "date": "2026-11-17",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "ee661468eefdec6d0e472327a7268152721a8c1f",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/ee661468eefdec6d0e472327a7268152721a8c1f",
+   "at": "2026-11-17T09:59:19Z",
+   "date": "2026-11-17",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "2575e851e54393885811654a65928a2e1fa88d2b",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/2575e851e54393885811654a65928a2e1fa88d2b",
+   "at": "2026-11-16T15:48:43Z",
+   "date": "2026-11-16",
+   "message": "mitigasi porsi minus"
+  },
+  {
+   "sha": "c2a1b6a2b411549c72d49b257450d65ef3ce3558",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/c2a1b6a2b411549c72d49b257450d65ef3ce3558",
+   "at": "2026-11-16T14:40:53Z",
+   "date": "2026-11-16",
+   "message": "mitigasi bug harga 0 atau minus"
+  },
+  {
+   "sha": "23c5e7c39ef1fde08b7a3f41af38a068210f0daa",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/23c5e7c39ef1fde08b7a3f41af38a068210f0daa",
+   "at": "2026-11-15T04:43:17Z",
+   "date": "2026-11-15",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "ba9ad118d360e56ccb14f2535d49fbff69b7cc61",
+   "repo": "academic-learning-prototype",
+   "url": "https://github.com/Ghibran-nim/academic-learning-prototype/commit/ba9ad118d360e56ccb14f2535d49fbff69b7cc61",
+   "at": "2026-11-14T04:48:06Z",
+   "date": "2026-11-14",
+   "message": "update transisition"
+  },
+  {
+   "sha": "4056c2448865c2fb7b0446d854ac00ac6c9ed763",
+   "repo": "academic-learning-prototype",
+   "url": "https://github.com/Ghibran-nim/academic-learning-prototype/commit/4056c2448865c2fb7b0446d854ac00ac6c9ed763",
+   "at": "2026-11-13T02:23:53Z",
+   "date": "2026-11-13",
+   "message": "update"
+  },
+  {
+   "sha": "8f6251306d63e61fc57f358064216a1f552eb44d",
+   "repo": "academic-learning-prototype",
+   "url": "https://github.com/Ghibran-nim/academic-learning-prototype/commit/8f6251306d63e61fc57f358064216a1f552eb44d",
+   "at": "2026-11-13T02:18:36Z",
+   "date": "2026-11-13",
+   "message": "initial commit"
+  },
+  {
+   "sha": "1f645ada4ea4019a1248ee7e59aaf71007033d16",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/1f645ada4ea4019a1248ee7e59aaf71007033d16",
+   "at": "2026-11-13T02:07:22Z",
+   "date": "2026-11-13",
+   "message": "update"
+  },
+  {
+   "sha": "e66f0dda28d2bad8809b71e2b5f2a3115cdcfce6",
+   "repo": "interactive-sales-dashboard-with-IBM-Bob",
+   "url": "https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob/commit/e66f0dda28d2bad8809b71e2b5f2a3115cdcfce6",
+   "at": "2026-11-12T16:35:53Z",
+   "date": "2026-11-12",
+   "message": "fourth commit"
+  },
+  {
+   "sha": "c115c4659bc806977648b9e1d4e951c0bb16be26",
+   "repo": "CodingCamp-111126-anandhakaghibranmas",
+   "url": "https://github.com/Ghibran-nim/CodingCamp-111126-anandhakaghibranmas/commit/c115c4659bc806977648b9e1d4e951c0bb16be26",
+   "at": "2026-11-12T16:05:47Z",
+   "date": "2026-11-12",
+   "message": "initial commit"
+  },
+  {
+   "sha": "1ab6a3652587c5e2128f06f378e025a1b0df584b",
+   "repo": "CodingCamp-111126-anandhakaghibranmas",
+   "url": "https://github.com/Ghibran-nim/CodingCamp-111126-anandhakaghibranmas/commit/1ab6a3652587c5e2128f06f378e025a1b0df584b",
+   "at": "2026-11-12T15:55:04Z",
+   "date": "2026-11-12",
+   "message": "Initial commit"
+  },
+  {
+   "sha": "672b1cb5460272b9bc36ea168924516806618598",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/672b1cb5460272b9bc36ea168924516806618598",
+   "at": "2026-11-10T02:23:17Z",
+   "date": "2026-11-10",
+   "message": "update"
+  },
+  {
+   "sha": "aef3cf664e2db6d6566174250ee6bb9786dd4e28",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/aef3cf664e2db6d6566174250ee6bb9786dd4e28",
+   "at": "2026-11-08T06:26:23Z",
+   "date": "2026-11-08",
+   "message": "Update latest project date in README"
+  },
+  {
+   "sha": "0d80477f02854b3a7c8e5541d9b4c722dcdb5d51",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/0d80477f02854b3a7c8e5541d9b4c722dcdb5d51",
+   "at": "2026-11-08T04:30:29Z",
+   "date": "2026-11-08",
+   "message": "Update README with new technologies and project stats"
+  },
+  {
+   "sha": "2b0b55f5f34268c9d0c46f2189eca0b887b40067",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/2b0b55f5f34268c9d0c46f2189eca0b887b40067",
+   "at": "2026-11-07T15:35:45Z",
+   "date": "2026-11-07",
+   "message": "Correct project counts in README"
+  },
+  {
+   "sha": "79773f908e4428e6d482dcdd77789fbf453c48a2",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/79773f908e4428e6d482dcdd77789fbf453c48a2",
+   "at": "2026-11-07T15:34:03Z",
+   "date": "2026-11-07",
+   "message": "Remove TensorFlow and PyTorch badges"
+  },
+  {
+   "sha": "f9c456fa46f53ad76f763c32b776082527a38039",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/f9c456fa46f53ad76f763c32b776082527a38039",
+   "at": "2026-11-07T15:32:22Z",
+   "date": "2026-11-07",
+   "message": "Update project name in README"
+  },
+  {
+   "sha": "fde3f65ad1244ef02f738bc2678c38c373b65f10",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/fde3f65ad1244ef02f738bc2678c38c373b65f10",
+   "at": "2026-11-07T15:31:47Z",
+   "date": "2026-11-07",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "cd9f3f66dbb38653f3139ee571da01344c716b36",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/cd9f3f66dbb38653f3139ee571da01344c716b36",
+   "at": "2026-11-07T15:27:42Z",
+   "date": "2026-11-07",
+   "message": "Initial commit"
+  },
+  {
+   "sha": "cc6cd94e146c41fba632c96fc6fdf31a15d39047",
+   "repo": "Project-Simple-ETL-with-Pandas",
+   "url": "https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas/commit/cc6cd94e146c41fba632c96fc6fdf31a15d39047",
+   "at": "2026-11-04T04:18:06Z",
+   "date": "2026-11-04",
+   "message": "Rename files for consistency and clarity"
+  },
+  {
+   "sha": "f35b554553caff11d306f4cc92ba579e95973e8b",
+   "repo": "Project-Simple-ETL-with-Pandas",
+   "url": "https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas/commit/f35b554553caff11d306f4cc92ba579e95973e8b",
+   "at": "2026-11-04T04:16:46Z",
+   "date": "2026-11-04",
+   "message": "Initialize README with project details and structure"
+  },
+  {
+   "sha": "e603dd28daed6ac2da65fd15193781bb16c09407",
+   "repo": "Project-Simple-ETL-with-Pandas",
+   "url": "https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas/commit/e603dd28daed6ac2da65fd15193781bb16c09407",
+   "at": "2026-11-04T04:12:15Z",
+   "date": "2026-11-04",
+   "message": "Initial commit: Menambahkan script ETL dan mock data"
+  },
+  {
+   "sha": "dbc3f166ae0052d23fc24adaf5647c478bb60a54",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/dbc3f166ae0052d23fc24adaf5647c478bb60a54",
+   "at": "2026-10-30T14:44:34Z",
+   "date": "2026-10-30",
+   "message": "Update chord_simulation.py"
+  },
+  {
+   "sha": "b1086492340c2577d3d4ef84c2895388bfe24517",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/b1086492340c2577d3d4ef84c2895388bfe24517",
+   "at": "2026-10-30T14:41:58Z",
+   "date": "2026-10-30",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "085bc3b5e5f67f6814f1247f9c72b0dffc2b14e6",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/085bc3b5e5f67f6814f1247f9c72b0dffc2b14e6",
+   "at": "2026-10-30T14:41:02Z",
+   "date": "2026-10-30",
+   "message": "Delete tugas-06-penamaan-dht/bukti/bukti 06.png"
+  },
+  {
+   "sha": "f39bd8c383df76fcffc9c1d911d48ac7c74df157",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/f39bd8c383df76fcffc9c1d911d48ac7c74df157",
+   "at": "2026-10-30T14:10:21Z",
+   "date": "2026-10-30",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "b5fd41560f1230a23c692b50309fefb31150a85d",
+   "repo": "keamananSiber-Kriptografi",
+   "url": "https://github.com/Ghibran-nim/keamananSiber-Kriptografi/commit/b5fd41560f1230a23c692b50309fefb31150a85d",
+   "at": "2026-10-29T08:21:30Z",
+   "date": "2026-10-29",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "a3397527aca571603eb215738a4e3461c19dfba7",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/a3397527aca571603eb215738a4e3461c19dfba7",
+   "at": "2026-10-27T14:11:00Z",
+   "date": "2026-10-27",
+   "message": "Update models.js"
+  },
+  {
+   "sha": "b249781181f7b7416fde02264665b09bc161f627",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/b249781181f7b7416fde02264665b09bc161f627",
+   "at": "2026-10-27T13:57:49Z",
+   "date": "2026-10-27",
+   "message": "Update models.js"
+  },
+  {
+   "sha": "34540d809e84381f6748916a572a1197455c083b",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/34540d809e84381f6748916a572a1197455c083b",
+   "at": "2026-10-27T13:56:47Z",
+   "date": "2026-10-27",
+   "message": "add skeleton"
+  },
+  {
+   "sha": "aecbbf0ebbefba791447407c3ebdc51f714fc1d1",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/aecbbf0ebbefba791447407c3ebdc51f714fc1d1",
+   "at": "2026-10-27T13:42:11Z",
+   "date": "2026-10-27",
+   "message": "update version 0.1"
+  },
+  {
+   "sha": "c9195d84a2b8ece4129f1a5b964a8951190def81",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/c9195d84a2b8ece4129f1a5b964a8951190def81",
+   "at": "2026-10-24T11:21:48Z",
+   "date": "2026-10-24",
+   "message": "fixing script pembayaran"
+  },
+  {
+   "sha": "0fde04aa8d5fce646b17ee8faee7ca567d4431f5",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/0fde04aa8d5fce646b17ee8faee7ca567d4431f5",
+   "at": "2026-10-24T11:14:19Z",
+   "date": "2026-10-24",
+   "message": "fixing detail menu"
+  },
+  {
+   "sha": "e0f7aa034f05448fc191fe8ac44692a747f55079",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/e0f7aa034f05448fc191fe8ac44692a747f55079",
+   "at": "2026-10-24T11:06:11Z",
+   "date": "2026-10-24",
+   "message": "fix the navigation"
+  },
+  {
+   "sha": "86aff8a2199ae30ad96773215c31086789f10ed4",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/86aff8a2199ae30ad96773215c31086789f10ed4",
+   "at": "2026-10-24T10:54:40Z",
+   "date": "2026-10-24",
+   "message": "update dashboard pegawai"
+  },
+  {
+   "sha": "221b7ea8f84f84baf1faaaa3c5f56188600b4060",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/221b7ea8f84f84baf1faaaa3c5f56188600b4060",
+   "at": "2026-10-24T10:44:16Z",
+   "date": "2026-10-24",
+   "message": "connecting to local database"
+  },
+  {
+   "sha": "2e20c7bcad34ae0a04bee6100eb0209c020d9476",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/2e20c7bcad34ae0a04bee6100eb0209c020d9476",
+   "at": "2026-10-24T09:46:29Z",
+   "date": "2026-10-24",
+   "message": "tes dari ghibran"
+  },
+  {
+   "sha": "5ae9bb39fb531d269d1dc55da0d326644e6cd91c",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/5ae9bb39fb531d269d1dc55da0d326644e6cd91c",
+   "at": "2026-10-21T16:58:14Z",
+   "date": "2026-10-21",
+   "message": "Add new configuration value in config.js"
+  },
+  {
+   "sha": "a7e5f8179b42f07a8d63df8b1f5c58ebaefbbcea",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/a7e5f8179b42f07a8d63df8b1f5c58ebaefbbcea",
+   "at": "2026-10-21T16:57:14Z",
+   "date": "2026-10-21",
+   "message": "Switch from Supabase to local storage for order handling"
+  },
+  {
+   "sha": "8809102afa7b8035bfe422688a0d37da8bb6522d",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/8809102afa7b8035bfe422688a0d37da8bb6522d",
+   "at": "2026-10-21T16:55:53Z",
+   "date": "2026-10-21",
+   "message": "Implement local login simulation in login.js"
+  },
+  {
+   "sha": "527e9d234852dc0df0b8864f1904696fe28edfb8",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/527e9d234852dc0df0b8864f1904696fe28edfb8",
+   "at": "2026-10-21T16:53:30Z",
+   "date": "2026-10-21",
+   "message": "Update payment script for offline transaction handling"
+  },
+  {
+   "sha": "8f70f07bceba7f318e6a7118adff84524562a157",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/8f70f07bceba7f318e6a7118adff84524562a157",
+   "at": "2026-10-21T16:48:50Z",
+   "date": "2026-10-21",
+   "message": "connecting to database..."
+  },
+  {
+   "sha": "5401f3812bddd6aa3a365ef0a7f2a46fe46b8178",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/5401f3812bddd6aa3a365ef0a7f2a46fe46b8178",
+   "at": "2026-10-21T16:41:41Z",
+   "date": "2026-10-21",
+   "message": "Remove Supabase configuration from config.js"
+  },
+  {
+   "sha": "5d2272c14b33144075486c31a14202bf2757097c",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/5d2272c14b33144075486c31a14202bf2757097c",
+   "at": "2026-10-21T16:39:06Z",
+   "date": "2026-10-21",
+   "message": "connecting to database..."
+  },
+  {
+   "sha": "6e9c7cdbede4f67c8fef03f181b5725ccf7864f7",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/6e9c7cdbede4f67c8fef03f181b5725ccf7864f7",
+   "at": "2026-10-20T15:18:57Z",
+   "date": "2026-10-20",
+   "message": "Update JURNAL.md with AI tool usage details"
+  },
+  {
+   "sha": "b31a5fbe337d1f2d90473721d1d7c4a38d3eb5f8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/b31a5fbe337d1f2d90473721d1d7c4a38d3eb5f8",
+   "at": "2026-10-20T15:18:07Z",
+   "date": "2026-10-20",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "af7ae71026eafdc6fe0b3edb5937d2b8715d74c8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/af7ae71026eafdc6fe0b3edb5937d2b8715d74c8",
+   "at": "2026-10-20T15:15:50Z",
+   "date": "2026-10-20",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "f331660ac449ab996239f671465d74d98766d865",
+   "repo": "toko-pastri",
+   "url": "https://github.com/Ghibran-nim/toko-pastri/commit/f331660ac449ab996239f671465d74d98766d865",
+   "at": "2026-10-20T15:00:09Z",
+   "date": "2026-10-20",
+   "message": "first commit"
+  },
+  {
+   "sha": "546ac4863090de9ed62a1ad8668c8ae5eda95248",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/546ac4863090de9ed62a1ad8668c8ae5eda95248",
+   "at": "2026-10-19T16:55:21Z",
+   "date": "2026-10-19",
+   "message": "update menu custom"
+  },
+  {
+   "sha": "2a62c05cbb32f1cf7958f24dc867bde4fd47948d",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/2a62c05cbb32f1cf7958f24dc867bde4fd47948d",
+   "at": "2026-10-19T16:18:43Z",
+   "date": "2026-10-19",
+   "message": "update database"
+  },
+  {
+   "sha": "74804e742471ebe295db2b0e16bcd90841d7bea7",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/74804e742471ebe295db2b0e16bcd90841d7bea7",
+   "at": "2026-10-19T16:17:29Z",
+   "date": "2026-10-19",
+   "message": "fix: remove node_modules from git tracking"
+  },
+  {
+   "sha": "2b356ddc52bbecaff8dd06ba7c6c1d2cbf8bbddf",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/2b356ddc52bbecaff8dd06ba7c6c1d2cbf8bbddf",
+   "at": "2026-10-19T16:15:45Z",
+   "date": "2026-10-19",
+   "message": "update database"
+  },
+  {
+   "sha": "ae52b0b4856a0a7f0e1b79d72672a2ed0d8f550d",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ae52b0b4856a0a7f0e1b79d72672a2ed0d8f550d",
+   "at": "2026-10-19T08:06:19Z",
+   "date": "2026-10-19",
+   "message": "add config.js to root"
+  },
+  {
+   "sha": "7e7c65dfcef74d8aa350bde9c8890588bee84de0",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/7e7c65dfcef74d8aa350bde9c8890588bee84de0",
+   "at": "2026-10-19T08:04:41Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "64f155db15e68c5e86c17ba3f1cdf47877eedbe4",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/64f155db15e68c5e86c17ba3f1cdf47877eedbe4",
+   "at": "2026-10-19T07:59:13Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "ba25c2ba635a16a506ffb8017414cb844a1b7b46",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ba25c2ba635a16a506ffb8017414cb844a1b7b46",
+   "at": "2026-10-19T07:57:53Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "3ea9070791f0308665ea591cf89c650d235ccfea",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/3ea9070791f0308665ea591cf89c650d235ccfea",
+   "at": "2026-10-19T07:54:41Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "a7819004b51a9217b4ef90b0f8bf926635df6495",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/a7819004b51a9217b4ef90b0f8bf926635df6495",
+   "at": "2026-10-19T07:51:26Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "a419f46428a582a48d2689bb00259746be15a776",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/a419f46428a582a48d2689bb00259746be15a776",
+   "at": "2026-10-19T07:43:48Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "d593ada3ce5dabafdc13e8f5d8046edb81614585",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/d593ada3ce5dabafdc13e8f5d8046edb81614585",
+   "at": "2026-10-19T07:38:19Z",
+   "date": "2026-10-19",
+   "message": "update config"
+  },
+  {
+   "sha": "30b5fdd80fb26a7453b995f3e2d8f5dd593fd526",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/30b5fdd80fb26a7453b995f3e2d8f5dd593fd526",
+   "at": "2026-10-19T06:27:10Z",
+   "date": "2026-10-19",
+   "message": "update js for penjual"
+  },
+  {
+   "sha": "cbd56fbf332f094db486d7b2e15df08ddb2f02d9",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/cbd56fbf332f094db486d7b2e15df08ddb2f02d9",
+   "at": "2026-10-18T14:23:15Z",
+   "date": "2026-10-18",
+   "message": "connecting to database..."
+  },
+  {
+   "sha": "b289a499875eee63fd555e6494799bc2208c2c97",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/b289a499875eee63fd555e6494799bc2208c2c97",
+   "at": "2026-10-18T13:59:22Z",
+   "date": "2026-10-18",
+   "message": "connecting to database..."
+  },
+  {
+   "sha": "96edc80915e78be025ddcd28ffa4376f3e4b641b",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/96edc80915e78be025ddcd28ffa4376f3e4b641b",
+   "at": "2026-10-18T08:53:22Z",
+   "date": "2026-10-18",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "7ea6d33d73123a126f27134f47bd1905a2e45642",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/7ea6d33d73123a126f27134f47bd1905a2e45642",
+   "at": "2026-10-18T08:53:11Z",
+   "date": "2026-10-18",
+   "message": "update menu custom"
+  },
+  {
+   "sha": "c13c92005eb02c66040f2f1b98ea481578152c1c",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/c13c92005eb02c66040f2f1b98ea481578152c1c",
+   "at": "2026-10-18T08:13:15Z",
+   "date": "2026-10-18",
+   "message": "Delete SKPL Sabangdoor.pdf"
+  },
+  {
+   "sha": "8156df6060a4a8c1641ce73da8b530d2a2a15729",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/8156df6060a4a8c1641ce73da8b530d2a2a15729",
+   "at": "2026-10-18T07:29:37Z",
+   "date": "2026-10-18",
+   "message": "delete ai system"
+  },
+  {
+   "sha": "ea700c07d28005b64f0ab0cf3ca34bd8c58e95c2",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ea700c07d28005b64f0ab0cf3ca34bd8c58e95c2",
+   "at": "2026-10-18T06:49:02Z",
+   "date": "2026-10-18",
+   "message": "update rls for menu_custom"
+  },
+  {
+   "sha": "4212a624930ed85ba01bac56fde46cbdd0192a30",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/4212a624930ed85ba01bac56fde46cbdd0192a30",
+   "at": "2026-10-18T06:46:18Z",
+   "date": "2026-10-18",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "9062e2d13f4956667fff80b922bdb93632b765a0",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/9062e2d13f4956667fff80b922bdb93632b765a0",
+   "at": "2026-10-18T06:46:06Z",
+   "date": "2026-10-18",
+   "message": "update database"
+  },
+  {
+   "sha": "5faa7ad66471ae9fe2f0f4e5f861f09d55208224",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/5faa7ad66471ae9fe2f0f4e5f861f09d55208224",
+   "at": "2026-10-17T07:42:42Z",
+   "date": "2026-10-17",
+   "message": "update pegawai page js"
+  },
+  {
+   "sha": "c753e7020f3619b84989ca2c04006bb725abbb77",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/c753e7020f3619b84989ca2c04006bb725abbb77",
+   "at": "2026-10-17T06:30:59Z",
+   "date": "2026-10-17",
+   "message": "connect to databse"
+  },
+  {
+   "sha": "368cc41249e4cf2ed7ed76f9b9c57dc2548e3417",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/368cc41249e4cf2ed7ed76f9b9c57dc2548e3417",
+   "at": "2026-10-17T05:55:15Z",
+   "date": "2026-10-17",
+   "message": "update login page"
+  },
+  {
+   "sha": "9dbc609b97b58f1ce0e7a037bb3162c02f3a5529",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/9dbc609b97b58f1ce0e7a037bb3162c02f3a5529",
+   "at": "2026-10-17T05:46:25Z",
+   "date": "2026-10-17",
+   "message": "update auth for pegawai"
+  },
+  {
+   "sha": "1f169409c8f4c4ff72f35d90bab1578dd711c027",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/1f169409c8f4c4ff72f35d90bab1578dd711c027",
+   "at": "2026-10-17T05:30:09Z",
+   "date": "2026-10-17",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "f0dde3b0d73a77df90ba6c1df11214807a4dee51",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/f0dde3b0d73a77df90ba6c1df11214807a4dee51",
+   "at": "2026-10-17T05:29:59Z",
+   "date": "2026-10-17",
+   "message": "update auth for pegawai"
+  },
+  {
+   "sha": "372138657a4e2bc0a140235302fcd1b999545a3c",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/372138657a4e2bc0a140235302fcd1b999545a3c",
+   "at": "2026-10-17T04:25:39Z",
+   "date": "2026-10-17",
+   "message": "update login page"
+  },
+  {
+   "sha": "ec889d8229a92babc7f4583b35ff93a96e623288",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ec889d8229a92babc7f4583b35ff93a96e623288",
+   "at": "2026-10-17T04:17:21Z",
+   "date": "2026-10-17",
+   "message": "add login page for pegawai and connecting from index"
+  },
+  {
+   "sha": "f8094b3912e285ae037cb34055b85adfd609ed00",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/f8094b3912e285ae037cb34055b85adfd609ed00",
+   "at": "2026-10-17T03:57:51Z",
+   "date": "2026-10-17",
+   "message": "update index for dimsum mentai mix"
+  },
+  {
+   "sha": "456e9734da922fa8c3ed43ffc0e650d21e59efcc",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/456e9734da922fa8c3ed43ffc0e650d21e59efcc",
+   "at": "2026-10-17T03:54:50Z",
+   "date": "2026-10-17",
+   "message": "add detail menu for dimsum mentai mix"
+  },
+  {
+   "sha": "f0723d6eba3d83a99d97edcd3e60ae81658667c5",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/f0723d6eba3d83a99d97edcd3e60ae81658667c5",
+   "at": "2026-10-16T16:57:52Z",
+   "date": "2026-10-16",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "0d56fccede38257b327a7681cfd1096298636cd8",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/0d56fccede38257b327a7681cfd1096298636cd8",
+   "at": "2026-10-16T16:57:41Z",
+   "date": "2026-10-16",
+   "message": "update css for cart"
+  },
+  {
+   "sha": "266aebab7b253f87f8cd50cb83cfe623ba56e986",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/266aebab7b253f87f8cd50cb83cfe623ba56e986",
+   "at": "2026-10-16T16:01:08Z",
+   "date": "2026-10-16",
+   "message": "add page for pegawai"
+  },
+  {
+   "sha": "e0ff962c325f3454ff84c120dcb0405491e2fbb4",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/e0ff962c325f3454ff84c120dcb0405491e2fbb4",
+   "at": "2026-10-16T15:55:46Z",
+   "date": "2026-10-16",
+   "message": "update js, add interaction back to main/home page"
+  },
+  {
+   "sha": "ee490cd3760dc681f2729ddfbce3b16158a12c14",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ee490cd3760dc681f2729ddfbce3b16158a12c14",
+   "at": "2026-10-16T15:50:12Z",
+   "date": "2026-10-16",
+   "message": "in index add bakpao"
+  },
+  {
+   "sha": "be90d3334521023eae960155271809905e330f55",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/be90d3334521023eae960155271809905e330f55",
+   "at": "2026-10-16T15:46:48Z",
+   "date": "2026-10-16",
+   "message": "add bakpao, and styling"
+  },
+  {
+   "sha": "4cbc0be3197939de4e8b1064b532a84f73e46c75",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/4cbc0be3197939de4e8b1064b532a84f73e46c75",
+   "at": "2026-10-16T15:39:25Z",
+   "date": "2026-10-16",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "ac83e1bdae0f5e5677c5ae63eb3e56ee615c0470",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/ac83e1bdae0f5e5677c5ae63eb3e56ee615c0470",
+   "at": "2026-10-16T15:38:52Z",
+   "date": "2026-10-16",
+   "message": "update css for detail-menu"
+  },
+  {
+   "sha": "46808da91c7b2a2e129eefa949949a9fb936bebb",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/46808da91c7b2a2e129eefa949949a9fb936bebb",
+   "at": "2026-10-15T15:39:50Z",
+   "date": "2026-10-15",
+   "message": "update .env"
+  },
+  {
+   "sha": "2c2747def4cc5098ea003fe180122fe996ad9bdd",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/2c2747def4cc5098ea003fe180122fe996ad9bdd",
+   "at": "2026-10-15T15:38:23Z",
+   "date": "2026-10-15",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "4b102e72091265418d625149da131d6f5c8db6e9",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/4b102e72091265418d625149da131d6f5c8db6e9",
+   "at": "2026-10-15T15:37:57Z",
+   "date": "2026-10-15",
+   "message": "supabase"
+  },
+  {
+   "sha": "7cec16801b1fe9a20f0f987ac676d2d92b740c62",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/7cec16801b1fe9a20f0f987ac676d2d92b740c62",
+   "at": "2026-10-13T12:28:36Z",
+   "date": "2026-10-13",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "6712252a4a2b9e61cb8b1b09ce6179ff6811ec64",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/6712252a4a2b9e61cb8b1b09ce6179ff6811ec64",
+   "at": "2026-10-13T12:28:23Z",
+   "date": "2026-10-13",
+   "message": "update detail-menu.html and fix styling and give interactions with js"
+  },
+  {
+   "sha": "5f803f452a135f059578c4da9d9cf1423287bff6",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/5f803f452a135f059578c4da9d9cf1423287bff6",
+   "at": "2026-10-12T13:31:31Z",
+   "date": "2026-10-12",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "f7277ebaf43f9845a26230b143f050f07cb1deae",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/f7277ebaf43f9845a26230b143f050f07cb1deae",
+   "at": "2026-10-11T07:57:21Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "536d124cfc239cf1c8c797ce654113d966999396",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/536d124cfc239cf1c8c797ce654113d966999396",
+   "at": "2026-10-11T07:29:24Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "472eb7298a24059c838a07c24ca9e25b5299ccba",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/472eb7298a24059c838a07c24ca9e25b5299ccba",
+   "at": "2026-10-11T07:25:30Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "b2f50fff62dec55acac01fe2cd04a682b70d77f1",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/b2f50fff62dec55acac01fe2cd04a682b70d77f1",
+   "at": "2026-10-11T07:09:50Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "08360bc0cd8c304cdaa335504d16e2b4f095b67c",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/08360bc0cd8c304cdaa335504d16e2b4f095b67c",
+   "at": "2026-10-11T07:07:43Z",
+   "date": "2026-10-11",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "sha": "bbc2817bdb12764227010d82fd7941766a9506b5",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/bbc2817bdb12764227010d82fd7941766a9506b5",
+   "at": "2026-10-11T07:06:34Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "26df739933fdc6c36d1172b0785d8079cdb0039b",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/26df739933fdc6c36d1172b0785d8079cdb0039b",
+   "at": "2026-10-11T07:00:05Z",
+   "date": "2026-10-11",
+   "message": "update detail-menu.html and add styling"
+  },
+  {
+   "sha": "db7437dfd7a4a87744eded95501928149d3bb1e8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/db7437dfd7a4a87744eded95501928149d3bb1e8",
+   "at": "2026-10-11T06:19:19Z",
+   "date": "2026-10-11",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "8b5afb56c4173d6cc1dbde820acc63228abf83ed",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/8b5afb56c4173d6cc1dbde820acc63228abf83ed",
+   "at": "2026-10-11T06:05:49Z",
+   "date": "2026-10-11",
+   "message": "bukti rpc"
+  },
+  {
+   "sha": "702ed276f3fd5363d4beab547feeca8ce256fb9e",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/702ed276f3fd5363d4beab547feeca8ce256fb9e",
+   "at": "2026-10-10T15:39:39Z",
+   "date": "2026-10-10",
+   "message": "add detail-menu.html"
+  },
+  {
+   "sha": "66dc6fbbe4ab3538c10d7b149724827a4a594bad",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/66dc6fbbe4ab3538c10d7b149724827a4a594bad",
+   "at": "2026-10-10T14:15:49Z",
+   "date": "2026-10-10",
+   "message": "update index.html"
+  },
+  {
+   "sha": "83c3022b79f46592a2aae52ef5d45b5c9c5d6b17",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/83c3022b79f46592a2aae52ef5d45b5c9c5d6b17",
+   "at": "2026-10-10T03:41:51Z",
+   "date": "2026-10-10",
+   "message": "Implement user balance check and payment processing"
+  },
+  {
+   "sha": "aaad9f18a3dc891a1ad1d1645cd4cd03cf63a876",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/aaad9f18a3dc891a1ad1d1645cd4cd03cf63a876",
+   "at": "2026-10-10T03:41:36Z",
+   "date": "2026-10-10",
+   "message": "Update client.py"
+  },
+  {
+   "sha": "4af40ff8690fb9c49a871d3927f03a6a99ea9a4b",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/4af40ff8690fb9c49a871d3927f03a6a99ea9a4b",
+   "at": "2026-10-04T14:58:23Z",
+   "date": "2026-10-04",
+   "message": "Update JURNAL.md with AI usage details"
+  },
+  {
+   "sha": "971d4124a0d738c46f5542b965f87e62cc6b282b",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/971d4124a0d738c46f5542b965f87e62cc6b282b",
+   "at": "2026-10-04T14:52:02Z",
+   "date": "2026-10-04",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "e1dc73011bb61a80d436f5b47a745277eb72be1d",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/e1dc73011bb61a80d436f5b47a745277eb72be1d",
+   "at": "2026-10-04T14:37:09Z",
+   "date": "2026-10-04",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "06a98a27710416efabaaffa375b031e008df12e0",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/06a98a27710416efabaaffa375b031e008df12e0",
+   "at": "2026-10-04T14:34:34Z",
+   "date": "2026-10-04",
+   "message": "Selesai tugas 3: implementasi multithreading dengan Lock dan Dockerfile"
+  },
+  {
+   "sha": "54d5f67923d3e1e18ab6be39168b6cc5da25d9be",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/54d5f67923d3e1e18ab6be39168b6cc5da25d9be",
+   "at": "2026-09-27T14:41:52Z",
+   "date": "2026-09-27",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "7df706dc54e08e508ef0d8bbd8ad2b6d58e61a2b",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/7df706dc54e08e508ef0d8bbd8ad2b6d58e61a2b",
+   "at": "2026-09-27T13:22:33Z",
+   "date": "2026-09-27",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "94418043964809aa9a871fa2d5e6389d3ada5cb9",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/94418043964809aa9a871fa2d5e6389d3ada5cb9",
+   "at": "2026-09-27T13:21:07Z",
+   "date": "2026-09-27",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "4b1544b4503e84cc0745bc6440950c1c5c707a52",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/4b1544b4503e84cc0745bc6440950c1c5c707a52",
+   "at": "2026-09-27T13:10:53Z",
+   "date": "2026-09-27",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "ef2cf44fc7c0290414e3d01fb43236e876d23246",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/ef2cf44fc7c0290414e3d01fb43236e876d23246",
+   "at": "2026-09-27T13:09:54Z",
+   "date": "2026-09-27",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "12ab2858e39e0e51b40cca374e5162803a7b37da",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/12ab2858e39e0e51b40cca374e5162803a7b37da",
+   "at": "2026-09-27T13:04:56Z",
+   "date": "2026-09-27",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "58a233fd7385cbec89b38d627f944980dad7ef04",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/58a233fd7385cbec89b38d627f944980dad7ef04",
+   "at": "2026-09-27T13:04:31Z",
+   "date": "2026-09-27",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "f7897a7e9e5e02f6e303cdb3d47a77e7cc8b7e29",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/f7897a7e9e5e02f6e303cdb3d47a77e7cc8b7e29",
+   "at": "2026-09-27T13:02:14Z",
+   "date": "2026-09-27",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "c5f13ab6b08244d10ad1f00f3febf59abad3e912",
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "url": "https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl/commit/c5f13ab6b08244d10ad1f00f3febf59abad3e912",
+   "at": "2026-09-27T07:16:18Z",
+   "date": "2026-09-27",
+   "message": "Initial commit: Add base folder structure and initial files"
+  },
+  {
+   "sha": "53c28094b9b28214dd299284c82a155fd9f64130",
+   "repo": "interactive-sales-dashboard-with-IBM-Bob",
+   "url": "https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob/commit/53c28094b9b28214dd299284c82a155fd9f64130",
+   "at": "2026-09-23T14:21:35Z",
+   "date": "2026-09-23",
+   "message": "Create README.md"
+  },
+  {
+   "sha": "cd11358dc9dd2c485781ff8843630bcdebcacfcd",
+   "repo": "interactive-sales-dashboard-with-IBM-Bob",
+   "url": "https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob/commit/cd11358dc9dd2c485781ff8843630bcdebcacfcd",
+   "at": "2026-09-23T14:07:22Z",
+   "date": "2026-09-23",
+   "message": "Initial commit: Add sales dashboard files"
+  },
+  {
+   "sha": "9ad1f9ac9dd499c2339d3edf3d93bcc473954f1c",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/9ad1f9ac9dd499c2339d3edf3d93bcc473954f1c",
+   "at": "2026-09-22T16:12:46Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "380e8e66891422900b605c7f08541b0293aa557e",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/380e8e66891422900b605c7f08541b0293aa557e",
+   "at": "2026-09-22T16:03:35Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "c759df5f5f0cd30b57b9330c41bd59e4258f151f",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/c759df5f5f0cd30b57b9330c41bd59e4258f151f",
+   "at": "2026-09-22T16:03:19Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "075a4a852f0b4359d13ed5d5e1ef750834a5d8d5",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/075a4a852f0b4359d13ed5d5e1ef750834a5d8d5",
+   "at": "2026-09-22T15:59:26Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "9b491b30eb831a4e82f23498b08f9f90480a3d04",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/9b491b30eb831a4e82f23498b08f9f90480a3d04",
+   "at": "2026-09-22T15:54:10Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "1e43a9482555c24d66f1db0f743b9408ef609216",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/1e43a9482555c24d66f1db0f743b9408ef609216",
+   "at": "2026-09-22T15:53:12Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "c08cec47caf8dc48d92a3b4cba04f9f11804ecf8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/c08cec47caf8dc48d92a3b4cba04f9f11804ecf8",
+   "at": "2026-09-22T15:52:45Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "4ba1ac54fed85c436f3a914b03b3713575813330",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/4ba1ac54fed85c436f3a914b03b3713575813330",
+   "at": "2026-09-22T15:51:57Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "06fbc1a30bcf7175ffaabd88c7b2de904095f711",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/06fbc1a30bcf7175ffaabd88c7b2de904095f711",
+   "at": "2026-09-22T15:50:30Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "95a741bb0f377afd7aec9b7410f02863e4ac1331",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/95a741bb0f377afd7aec9b7410f02863e4ac1331",
+   "at": "2026-09-22T15:49:48Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "c5eb65c37658e89c418adb5b24c47ee17c4d8c66",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/c5eb65c37658e89c418adb5b24c47ee17c4d8c66",
+   "at": "2026-09-22T15:45:12Z",
+   "date": "2026-09-22",
+   "message": "Update JURNAL.md"
+  },
+  {
+   "sha": "01269986129f71ed043c74100929a6f96e5e94d7",
+   "repo": "superstore-data-analysis-with-postgresql",
+   "url": "https://github.com/Ghibran-nim/superstore-data-analysis-with-postgresql/commit/01269986129f71ed043c74100929a6f96e5e94d7",
+   "at": "2026-09-20T05:07:09Z",
+   "date": "2026-09-20",
+   "message": "add dataset"
+  },
+  {
+   "sha": "2d41b54e8888ef55bd61402f957fb11e049a9baa",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/2d41b54e8888ef55bd61402f957fb11e049a9baa",
+   "at": "2026-09-20T04:27:17Z",
+   "date": "2026-09-20",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "7d911fd3d06294dee033b5768a04199212e43062",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/7d911fd3d06294dee033b5768a04199212e43062",
+   "at": "2026-09-20T04:26:34Z",
+   "date": "2026-09-20",
+   "message": "Create README.md"
+  },
+  {
+   "sha": "c3c078ecdd7e72c6171f05bd67c2660c21e4a926",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/c3c078ecdd7e72c6171f05bd67c2660c21e4a926",
+   "at": "2026-09-20T04:25:12Z",
+   "date": "2026-09-20",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "82195f46bb942084b5f79f83462cbbc1083b36c8",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/82195f46bb942084b5f79f83462cbbc1083b36c8",
+   "at": "2026-09-20T04:23:56Z",
+   "date": "2026-09-20",
+   "message": "Delete Screenshot 2026-09-16 204744.png"
+  },
+  {
+   "sha": "2acd7326774cd2fe491c94c0a07b1a67686ace47",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/2acd7326774cd2fe491c94c0a07b1a67686ace47",
+   "at": "2026-09-20T04:23:38Z",
+   "date": "2026-09-20",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "33fabd8be548d97cf3053aa01775d6cbe417bb16",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/33fabd8be548d97cf3053aa01775d6cbe417bb16",
+   "at": "2026-09-20T04:23:06Z",
+   "date": "2026-09-20",
+   "message": "Delete README.md"
+  },
+  {
+   "sha": "e19fc1dcf126c2071ca911b5e04702d934090e1a",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/e19fc1dcf126c2071ca911b5e04702d934090e1a",
+   "at": "2026-09-20T04:21:05Z",
+   "date": "2026-09-20",
+   "message": "Update README.md"
+  },
+  {
+   "sha": "002054129712439675d16e684b23674feafb3efe",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/002054129712439675d16e684b23674feafb3efe",
+   "at": "2026-09-20T04:19:44Z",
+   "date": "2026-09-20",
+   "message": "Create README.md"
+  },
+  {
+   "sha": "1dafc79dd060514952815edaa962914ac607ea7d",
+   "repo": "sales-dashboard-2014-2017",
+   "url": "https://github.com/Ghibran-nim/sales-dashboard-2014-2017/commit/1dafc79dd060514952815edaa962914ac607ea7d",
+   "at": "2026-09-20T04:19:11Z",
+   "date": "2026-09-20",
+   "message": "Add dashboard screenshot and dataset"
+  },
+  {
+   "sha": "7523439c866a2fea40ecb917e3ddf1b06fb9d7a8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/7523439c866a2fea40ecb917e3ddf1b06fb9d7a8",
+   "at": "2026-09-20T03:21:33Z",
+   "date": "2026-09-20",
+   "message": "Update ANALISIS-TEMPLATE.md"
+  },
+  {
+   "sha": "abd31ed6e4110666db60a180728ed2664a634709",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/abd31ed6e4110666db60a180728ed2664a634709",
+   "at": "2026-09-19T13:41:56Z",
+   "date": "2026-09-19",
+   "message": "Update ANALISIS-TEMPLATE.md"
+  },
+  {
+   "sha": "cdd5f2f66226b7e6088bdc74dfff77630a8060b8",
+   "repo": "komputasi-awan-dan-terdistribusi",
+   "url": "https://github.com/Ghibran-nim/komputasi-awan-dan-terdistribusi/commit/cdd5f2f66226b7e6088bdc74dfff77630a8060b8",
+   "at": "2026-09-19T13:41:34Z",
+   "date": "2026-09-19",
+   "message": "Update ANALISIS-TEMPLATE.md"
+  },
+  {
+   "sha": "5ca0f5db124c72524e3a3ffba8a3d5687775b883",
+   "repo": "formatting-validating-data",
+   "url": "https://github.com/Ghibran-nim/formatting-validating-data/commit/5ca0f5db124c72524e3a3ffba8a3d5687775b883",
+   "at": "2026-08-15T11:00:55Z",
+   "date": "2026-08-15",
+   "message": "data/cleaned_data_superstore.xlsx"
+  },
+  {
+   "sha": "6fc54548dd3506b54b680ebc45dfaf0ffe62d1b3",
+   "repo": "formatting-validating-data",
+   "url": "https://github.com/Ghibran-nim/formatting-validating-data/commit/6fc54548dd3506b54b680ebc45dfaf0ffe62d1b3",
+   "at": "2026-08-15T10:59:44Z",
+   "date": "2026-08-15",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "c1e33f79abcf8a79e993b4ef25eaa5801efa289f",
+   "repo": "formatting-validating-data",
+   "url": "https://github.com/Ghibran-nim/formatting-validating-data/commit/c1e33f79abcf8a79e993b4ef25eaa5801efa289f",
+   "at": "2026-08-15T10:23:33Z",
+   "date": "2026-08-15",
+   "message": "Add project README"
+  },
+  {
+   "sha": "8f5c70defbae28e66e770cb431c8851943376b65",
+   "repo": "formatting-validating-data",
+   "url": "https://github.com/Ghibran-nim/formatting-validating-data/commit/8f5c70defbae28e66e770cb431c8851943376b65",
+   "at": "2026-08-15T10:16:50Z",
+   "date": "2026-08-15",
+   "message": "Add files via upload"
+  },
+  {
+   "sha": "2817837f1b21e1d05faffb4e3d790bad0b824a13",
+   "repo": "tes-github",
+   "url": "https://github.com/Ghibran-nim/tes-github/commit/2817837f1b21e1d05faffb4e3d790bad0b824a13",
+   "at": "2026-08-15T10:03:12Z",
+   "date": "2026-08-15",
+   "message": "Update tes-github.txt"
+  },
+  {
+   "sha": "743f308f8bc57ef55e21991c985a775f33f317c7",
+   "repo": "tes-github",
+   "url": "https://github.com/Ghibran-nim/tes-github/commit/743f308f8bc57ef55e21991c985a775f33f317c7",
+   "at": "2026-08-15T09:59:52Z",
+   "date": "2026-08-15",
+   "message": "learning github"
+  },
+  {
+   "sha": "e7e47986d4c6a69096e9dc1552ce8f597bfcb2f0",
+   "repo": "tes-github",
+   "url": "https://github.com/Ghibran-nim/tes-github/commit/e7e47986d4c6a69096e9dc1552ce8f597bfcb2f0",
+   "at": "2026-08-15T09:57:51Z",
+   "date": "2026-08-15",
+   "message": "Initial commit"
+  }
+ ]
+}

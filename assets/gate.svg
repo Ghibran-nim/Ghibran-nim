@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 80" width="440" height="80" role="img" aria-label="Enter the Star Stream"><style>
+.serif{font-family:'Gowun Batang','Palatino Linotype',Palatino,Georgia,serif}.sans{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+.tw{animation:tw 5s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.flow{stroke-linecap:round;fill:none;animation:flow 9s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-240}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="6" y="6" width="428" height="68" fill="#F5C451"/><rect x="11" y="11" width="418" height="58" fill="none" stroke="#0B1030" stroke-opacity=".5"/>
+<path d="M48 27Q48 40 61 40Q48 40 48 53Q48 40 35 40Q48 40 48 27Z" fill="#0B1030"/><path d="M392 27Q392 40 405 40Q392 40 392 53Q392 40 379 40Q392 40 392 27Z" fill="#0B1030"/>
+<text x="220" y="49" font-size="26" fill="#0B1030" class="serif" text-anchor="middle" font-weight="700">Enter the Star Stream</text></svg>
