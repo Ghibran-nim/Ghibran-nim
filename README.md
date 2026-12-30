@@ -11,7 +11,7 @@ Every star is a day of the last six months, higher when it was busier. Days with
 
 <a href="https://ghibran-nim.github.io/Ghibran-nim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sky-dark.svg"><img src="./assets/sky-light.svg" width="840" alt="Star chart of daily contributions, with streaks drawn as constellations"></picture></a>
 
-**191** commits. **3**-day streak, **8** at my best. **358** contributions in the last year.<br>
+**191** commits. **3**-day streak, **8** at my best. **362** contributions in the last year.<br>
 [Open the Star Stream](https://ghibran-nim.github.io/Ghibran-nim/) to read it day by day.
 
 ## Scenarios
@@ -111,7 +111,7 @@ Other scenarios: [SABANGDOR](https://github.com/Yannn610/self-ordering-system-sa
 <br>
 <table>
 <tr><th align="left">Month</th><th>Commits</th><th>Contributions</th><th>Active days</th></tr>
-<tr><td>December 2026</td><td align="right">24</td><td align="right">125</td><td align="right">16</td></tr>
+<tr><td>December 2026</td><td align="right">24</td><td align="right">129</td><td align="right">16</td></tr>
 <tr><td>November 2026</td><td align="right">36</td><td align="right">63</td><td align="right">18</td></tr>
 <tr><td>October 2026</td><td align="right">89</td><td align="right">142</td><td align="right">16</td></tr>
 <tr><td>September 2026</td><td align="right">35</td><td align="right">19</td><td align="right">4</td></tr>
