@@ -1,0 +1,218 @@
+{
+ "projects": [
+  {
+   "repo": "Food-Delivery-Time-Prediction",
+   "title": "Delivery Time Estimator",
+   "ml": true,
+   "tools": [
+    "Python",
+    "scikit-learn",
+    "NumPy",
+    "pandas",
+    "Streamlit"
+   ],
+   "text": "Linear regression whose coefficients are tuned by a genetic algorithm. It misses by 6.56 minutes on average, against 6.79 for linear regression alone."
+  },
+  {
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "title": "antiMBD",
+   "ml": true,
+   "tools": [
+    "Python",
+    "scikit-learn",
+    "FastAPI",
+    "React",
+    "Docker"
+   ],
+   "text": "An Isolation Forest trained on normal transactions flags unusual spending. An agent then gathers the evidence, and a person makes the call."
+  },
+  {
+   "repo": "food-delivery-prediction",
+   "title": "Fast, Medium or Slow",
+   "ml": true,
+   "tools": [
+    "Python",
+    "scikit-learn",
+    "pandas",
+    "Matplotlib",
+    "Streamlit"
+   ],
+   "text": "A decision tree sorts deliveries into three speeds and a KNN regressor predicts the minutes, with an ablation study of what each feature adds."
+  },
+  {
+   "repo": "Project-Simple-ETL-with-Pandas",
+   "title": "Simple ETL with Pandas",
+   "ml": true,
+   "tools": [
+    "Python",
+    "pandas"
+   ],
+   "text": "Cleans, structures and standardises hackathon participant data."
+  },
+  {
+   "repo": "Yannn610/self-ordering-system-sabangdoor-ippl",
+   "title": "SABANGDOR",
+   "tools": [
+    "JavaScript",
+    "Supabase",
+    "PostgreSQL"
+   ],
+   "text": "Self-ordering and point of sale for a dimsum outlet, built with a team."
+  },
+  {
+   "repo": "interactive-sales-dashboard-with-IBM-Bob",
+   "title": "Sales Analytics 2024",
+   "tools": [
+    "JavaScript",
+    "HTML"
+   ],
+   "text": "A sales dashboard with live filters and Chart.js charts."
+  }
+ ],
+ "tools": [
+  [
+   "Machine learning",
+   [
+    "Python",
+    "scikit-learn",
+    "pandas",
+    "NumPy",
+    "Matplotlib",
+    "Streamlit",
+    "PostgreSQL"
+   ]
+  ],
+  [
+   "Also used",
+   [
+    "FastAPI",
+    "Docker",
+    "Supabase",
+    "React",
+    "JavaScript",
+    "Vite",
+    "Node.js",
+    "Express",
+    "Go",
+    "PHP",
+    "HTML",
+    "CSS",
+    "Bootstrap"
+   ]
+  ],
+  [
+   "Everyday",
+   [
+    "VS Code",
+    "GitHub",
+    "Notion"
+   ]
+  ]
+ ],
+ "logos": {
+  "Python": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"
+  },
+  "scikit-learn": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg"
+  },
+  "pandas": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg",
+   "dark": "https://cdn.simpleicons.org/pandas/white"
+  },
+  "NumPy": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg"
+  },
+  "Matplotlib": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg"
+  },
+  "Streamlit": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg"
+  },
+  "PostgreSQL": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"
+  },
+  "PLpgSQL": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"
+  },
+  "FastAPI": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg"
+  },
+  "Docker": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg"
+  },
+  "Dockerfile": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg"
+  },
+  "Supabase": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg"
+  },
+  "React": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"
+  },
+  "JavaScript": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"
+  },
+  "Vite": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg"
+  },
+  "Node.js": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg"
+  },
+  "Express": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg",
+   "dark": "https://cdn.simpleicons.org/express/white"
+  },
+  "Go": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg"
+  },
+  "PHP": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg"
+  },
+  "HTML": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg"
+  },
+  "CSS": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg"
+  },
+  "Bootstrap": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg"
+  },
+  "PowerShell": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg"
+  },
+  "VS Code": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg",
+   "dark": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg"
+  },
+  "GitHub": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg",
+   "dark": "https://cdn.simpleicons.org/github/white"
+  },
+  "Notion": {
+   "light": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/notion/notion-original.svg",
+   "dark": "https://cdn.simpleicons.org/notion/white"
+  }
+ }
+}

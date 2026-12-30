@@ -3,8 +3,8 @@
  "today": "2026-12-30",
  "since": "2025-12-10",
  "totals": {
-  "commits": 192,
-  "contributionsLastYear": 351,
+  "commits": 190,
+  "contributionsLastYear": 357,
   "activeDays": 57
  },
  "streak": {
@@ -32,18 +32,13 @@
   },
   {
    "name": "JavaScript",
-   "repos": 3,
-   "bytes": 523124
+   "repos": 4,
+   "bytes": 552611
   },
   {
    "name": "CSS",
    "repos": 3,
-   "bytes": 97307
-  },
-  {
-   "name": "Luau",
-   "repos": 1,
-   "bytes": 637654
+   "bytes": 101330
   },
   {
    "name": "PLpgSQL",
@@ -75,13 +70,24 @@
    "pushed": "2026-12-30",
    "languages": {
     "Python": 136758,
-    "JavaScript": 39539,
-    "CSS": 11980,
+    "JavaScript": 46819,
+    "CSS": 16003,
     "PowerShell": 1596,
     "HTML": 683,
     "Dockerfile": 586
    },
    "commits": 5
+  },
+  {
+   "name": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim",
+   "description": null,
+   "fork": false,
+   "pushed": "2026-12-30",
+   "languages": {
+    "JavaScript": 22207
+   },
+   "commits": 15
   },
   {
    "name": "Food-Delivery-Time-Prediction",
@@ -93,15 +99,6 @@
     "Python": 33342
    },
    "commits": 1
-  },
-  {
-   "name": "Ghibran-nim",
-   "url": "https://github.com/Ghibran-nim/Ghibran-nim",
-   "description": null,
-   "fork": false,
-   "pushed": "2026-12-13",
-   "languages": {},
-   "commits": 14
   },
   {
    "name": "komputasi-awan-dan-terdistribusi",
@@ -140,17 +137,6 @@
     "CSS": 72639
    },
    "commits": 82
-  },
-  {
-   "name": "gorengan-24-jam-roblox",
-   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox",
-   "description": null,
-   "fork": false,
-   "pushed": "2026-11-25",
-   "languages": {
-    "Luau": 637654
-   },
-   "commits": 3
   },
   {
    "name": "food-delivery-prediction",
@@ -1836,10 +1822,18 @@
   },
   {
    "date": "2026-12-30",
-   "count": 1
+   "count": 7
   }
  ],
  "commits": [
+  {
+   "sha": "b77d17af13363b4f30b0384a735e4ff45752de10",
+   "repo": "Ghibran-nim",
+   "url": "https://github.com/Ghibran-nim/Ghibran-nim/commit/b77d17af13363b4f30b0384a735e4ff45752de10",
+   "at": "2026-12-30T06:05:54Z",
+   "date": "2026-12-30",
+   "message": "Rebuild profile with an Omniscient Reader's Viewpoint theme"
+  },
   {
    "sha": "63648e9efb6c03f8c2eac974d5b74f8e8dbcb987",
    "repo": "antiMBD-Makan-Budget-Diam-diam-",
@@ -2031,30 +2025,6 @@
    "at": "2026-11-25T05:28:59Z",
    "date": "2026-11-25",
    "message": "redesign and update security"
-  },
-  {
-   "sha": "f2b5599ab9446ce01e50af704127bf4ae911180f",
-   "repo": "gorengan-24-jam-roblox",
-   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/f2b5599ab9446ce01e50af704127bf4ae911180f",
-   "at": "2026-11-25T03:55:46Z",
-   "date": "2026-11-25",
-   "message": "update"
-  },
-  {
-   "sha": "36ab2f0196027629a02556d4624c58cea976ce1f",
-   "repo": "gorengan-24-jam-roblox",
-   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/36ab2f0196027629a02556d4624c58cea976ce1f",
-   "at": "2026-11-25T02:10:39Z",
-   "date": "2026-11-25",
-   "message": "update"
-  },
-  {
-   "sha": "fe3bcf6977b55a24edf13a6eef854f88fa63979d",
-   "repo": "gorengan-24-jam-roblox",
-   "url": "https://github.com/Ghibran-nim/gorengan-24-jam-roblox/commit/fe3bcf6977b55a24edf13a6eef854f88fa63979d",
-   "at": "2026-11-24T16:16:05Z",
-   "date": "2026-11-24",
-   "message": "feat: rebuild project architecture and 3D city map"
   },
   {
    "sha": "99614976b755073004e118274e367be8b4e224c3",

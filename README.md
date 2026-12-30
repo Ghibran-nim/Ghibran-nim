@@ -1,93 +1,118 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Ghibran. Reading data, writing code, one scenario at a time."></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg"><img src="./assets/name-light.svg" width="100%" alt="Ghibran"></picture>
 
-Hi, I'm **Ghibran**. I’m a Computer Science undergrad who loves learning about data and technology.
+I'm a Computer Science undergrad who loves learning about data. My field is **machine learning**.
 
 <!-- stats:start -->
-<p align="center"><img src="./assets/system.svg" width="840" alt="System messages from the Star Stream"></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/messages-dark.svg"><img src="./assets/messages-light.svg" width="840" alt="[ You have entered the Star Stream. ] [ Exclusive attribute: Machine Learning. ] [ The constellation ‘Keeper of Green Squares’ has noticed a 3-day streak. ] [ 190 commits have been added to the story. ]"></picture>
 
-<p align="center"><img src="./assets/status.svg" width="840" alt="192 commits, 3-day current streak, 8-day longest streak, 351 contributions in the last year"></p>
+## Star Stream
 
-<p align="center"><a href="https://ghibran-nim.github.io/Ghibran-nim/"><img src="./assets/constellation.svg" width="840" alt="Contributions per day over the last six months, drawn as stars"></a></p>
+Every star is a day of the last six months, higher when it was busier. Days without a break join into constellations, and the longest one is in blue.
 
-<p align="center"><a href="https://ghibran-nim.github.io/Ghibran-nim/"><img src="./assets/gate.svg" width="380" alt="Enter the Star Stream: explore every day, project and commit"></a></p>
+<a href="https://ghibran-nim.github.io/Ghibran-nim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sky-dark.svg"><img src="./assets/sky-light.svg" width="840" alt="Star chart of daily contributions, with streaks drawn as constellations"></picture></a>
 
-<p align="center"><img src="./assets/skills.svg" width="840" alt="Most used languages: Python in 6 repositories, HTML in 6 repositories, JavaScript in 3 repositories, CSS in 3 repositories, Luau in 1 repository, PLpgSQL in 1 repository"></p>
+**190** commits. **3**-day streak, **8** at my best. **357** contributions in the last year.<br>
+[Open the Star Stream](https://ghibran-nim.github.io/Ghibran-nim/) to read it day by day.
 
 ## Scenarios
 
-Open one to see how it was built.
+### [Delivery Time Estimator](https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction)
+
+Linear regression whose coefficients are tuned by a genetic algorithm. It misses by 6.56 minutes on average, against 6.79 for linear regression alone.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="24" height="24" alt="Python" title="Python">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="24" height="24" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="24" height="24" alt="NumPy" title="NumPy">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="24" height="24" alt="pandas" title="pandas"></picture>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" width="24" height="24" alt="Streamlit" title="Streamlit">
+
+### [antiMBD](https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-)
+
+An Isolation Forest trained on normal transactions flags unusual spending. An agent then gathers the evidence, and a person makes the call.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="24" height="24" alt="Python" title="Python">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="24" height="24" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="24" height="24" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="24" height="24" alt="React" title="React">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="24" height="24" alt="Docker" title="Docker">
+
+### [Fast, Medium or Slow](https://github.com/Ghibran-nim/food-delivery-prediction)
+
+A decision tree sorts deliveries into three speeds and a KNN regressor predicts the minutes, with an ablation study of what each feature adds.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="24" height="24" alt="Python" title="Python">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="24" height="24" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="24" height="24" alt="pandas" title="pandas"></picture>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" width="24" height="24" alt="Matplotlib" title="Matplotlib">&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" width="24" height="24" alt="Streamlit" title="Streamlit">
+
+### [Simple ETL with Pandas](https://github.com/Ghibran-nim/Project-Simple-ETL-with-Pandas)
+
+Cleans, structures and standardises hackathon participant data.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="24" height="24" alt="Python" title="Python">&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="24" height="24" alt="pandas" title="pandas"></picture>
+
+Other scenarios: [SABANGDOR](https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl), self-ordering and point of sale for a dimsum outlet, built with a team; [Sales Analytics 2024](https://github.com/Ghibran-nim/interactive-sales-dashboard-with-IBM-Bob), a sales dashboard with live filters and Chart.js charts.
+
+## Tools
+
+**Machine learning**
+
+<table>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"><br><sub>Python</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn"><br><sub>scikit-learn</sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" title="pandas"></picture><br><sub>pandas</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" title="NumPy"><br><sub>NumPy</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib"><br><sub>Matplotlib</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" width="40" height="40" alt="Streamlit" title="Streamlit"><br><sub>Streamlit</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+</tr>
+</table>
+
+**Also used**
+
+<table>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI"><br><sub>FastAPI</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker"><br><sub>Docker</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase" title="Supabase"><br><sub>Supabase</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="React" title="React"><br><sub>React</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"><br><sub>JavaScript</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite" title="Vite"><br><sub>Vite</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js"><br><sub>Node.js</sub></td>
+</tr>
+<tr>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="40" height="40" alt="Express" title="Express"></picture><br><sub>Express</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" width="40" height="40" alt="Go" title="Go"><br><sub>Go</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" width="40" height="40" alt="PHP" title="PHP"><br><sub>PHP</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML" title="HTML"><br><sub>HTML</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="CSS" title="CSS"><br><sub>CSS</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" title="Bootstrap"><br><sub>Bootstrap</sub></td>
+</tr>
+</table>
+
+**Everyday**
+
+<table>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code"><br><sub>VS Code</sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub"></picture><br><sub>GitHub</sub></td>
+<td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/notion/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/notion/notion-original.svg" width="40" height="40" alt="Notion" title="Notion"></picture><br><sub>Notion</sub></td>
+</tr>
+</table>
+
+**Languages I use most, by number of projects**
+
+<table>
+<tr>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"><br><sub>Python<br>6 projects</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML" title="HTML"><br><sub>HTML<br>6 projects</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"><br><sub>JavaScript<br>4 projects</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="CSS" title="CSS"><br><sub>CSS<br>3 projects</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PLpgSQL" title="PLpgSQL"><br><sub>PLpgSQL<br>1 project</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" width="40" height="40" alt="Go" title="Go"><br><sub>Go<br>1 project</sub></td>
+<td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg" width="40" height="40" alt="PowerShell" title="PowerShell"><br><sub>PowerShell<br>1 project</sub></td>
+</tr>
+</table>
+
+## Progress
 
 <details>
-<summary><b>antiMBD-Makan-Budget-Diam-diam-</b></summary>
-<br>
-<table>
-<tr><td>Built with</td><td>Python, JavaScript, CSS</td></tr>
-<tr><td>Commits</td><td>5</td></tr>
-<tr><td>Last push</td><td>30 Dec 2026</td></tr>
-</table>
-<p><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-">Open the repository</a></p>
-</details>
-<details>
-<summary><b>Food-Delivery-Time-Prediction</b></summary>
-<br>
-<table>
-<tr><td>Built with</td><td>Python</td></tr>
-<tr><td>Commits</td><td>1</td></tr>
-<tr><td>Last push</td><td>23 Dec 2026</td></tr>
-</table>
-<p><a href="https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction">Open the repository</a></p>
-</details>
-<details>
-<summary><b>FitLife-Health-Calculator</b></summary>
-<br>
-<table>
-<tr><td>Built with</td><td>HTML</td></tr>
-<tr><td>Commits</td><td>2</td></tr>
-<tr><td>Last push</td><td>1 Dec 2026</td></tr>
-</table>
-<p><a href="https://github.com/Ghibran-nim/FitLife-Health-Calculator">Open the repository</a></p>
-</details>
-<details>
-<summary><b>Yannn610/self-ordering-system-sabangdoor-ippl</b></summary>
-<br>
-<p>A web-based application designed to streamline patient queue management and enable real-time prescription tracking.</p>
-<table>
-<tr><td>Built with</td><td>JavaScript, PLpgSQL, HTML</td></tr>
-<tr><td>Commits</td><td>82</td></tr>
-<tr><td>Last push</td><td>28 Nov 2026</td></tr>
-</table>
-<p><a href="https://github.com/Yannn610/self-ordering-system-sabangdoor-ippl">Open the repository</a></p>
-</details>
-<details>
-<summary><b>gorengan-24-jam-roblox</b></summary>
-<br>
-<table>
-<tr><td>Built with</td><td>Luau</td></tr>
-<tr><td>Commits</td><td>3</td></tr>
-<tr><td>Last push</td><td>25 Nov 2026</td></tr>
-</table>
-<p><a href="https://github.com/Ghibran-nim/gorengan-24-jam-roblox">Open the repository</a></p>
-</details>
-<details>
-<summary><b>food-delivery-prediction</b></summary>
-<br>
-<table>
-<tr><td>Built with</td><td>Python</td></tr>
-<tr><td>Commits</td><td>6</td></tr>
-<tr><td>Last push</td><td>23 Nov 2026</td></tr>
-</table>
-<p><a href="https://github.com/Ghibran-nim/food-delivery-prediction">Open the repository</a></p>
-</details>
-
-## Progress log
-
-<details>
-<summary><b>Month by month</b></summary>
+<summary>Month by month</summary>
 <br>
 <table>
 <tr><th align="left">Month</th><th>Commits</th><th>Contributions</th><th>Active days</th></tr>
-<tr><td>December 2026</td><td align="right">22</td><td align="right">118</td><td align="right">16</td></tr>
-<tr><td>November 2026</td><td align="right">39</td><td align="right">63</td><td align="right">18</td></tr>
+<tr><td>December 2026</td><td align="right">23</td><td align="right">124</td><td align="right">16</td></tr>
+<tr><td>November 2026</td><td align="right">36</td><td align="right">63</td><td align="right">18</td></tr>
 <tr><td>October 2026</td><td align="right">89</td><td align="right">142</td><td align="right">16</td></tr>
 <tr><td>September 2026</td><td align="right">35</td><td align="right">19</td><td align="right">4</td></tr>
 <tr><td>August 2026</td><td align="right">7</td><td align="right">9</td><td align="right">1</td></tr>
@@ -95,9 +120,10 @@ Open one to see how it was built.
 </table>
 </details>
 <details>
-<summary><b>Latest commits</b></summary>
+<summary>Latest commits</summary>
 <br>
 <ul>
+<li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/b77d17af13363b4f30b0384a735e4ff45752de10">Rebuild profile with an Omniscient Reader&#39;s Viewpoint theme</a><br><sub>Ghibran-nim, 30 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/63648e9efb6c03f8c2eac974d5b74f8e8dbcb987">Rapikan antarmuka: bukti dan pembanding di samping keputusan</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 30 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/b09a2d0bd29b62e93e7e3d1d539bd3af0bf33fcc">Kembalikan agen ke Gemini</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/aa5885df86fa778ae5d826a1425caccf1f31b351">Ganti Gemini dengan model agen yang dilatih sendiri</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
@@ -105,23 +131,12 @@ Open one to see how it was built.
 <li><a href="https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/6833b4e6d0d1528dea5e18a554dc7535c7c86f93">Rilis awal antiMBD (Makan Budget Diam-diam)</a><br><sub>antiMBD-Makan-Budget-Diam-diam-, 26 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/Food-Delivery-Time-Prediction/commit/3e376362a0685741f63408aa342969779490a441">Add food delivery time estimation with linear regression and genetic algorithm</a><br><sub>Food-Delivery-Time-Prediction, 23 Dec 2026</sub></li>
 <li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/a8c1b7f5cd40f21a4df8bfe81fda97e8256bc62e">Update README.md</a><br><sub>Ghibran-nim, 13 Dec 2026</sub></li>
-<li><a href="https://github.com/Ghibran-nim/Ghibran-nim/commit/4b35d455e956f634140f51bf2dfb941f10ce91e4">Update README.md</a><br><sub>Ghibran-nim, 13 Dec 2026</sub></li>
 </ul>
 </details>
 
-<sub>Last updated 30 Dec 2026. Public activity only.</sub>
+<sub>Updated 30 Dec 2026 from public activity.</sub>
 <!-- stats:end -->
-
-## Inventory
-
-**Main:** Python, React
-
-**Also used:** HTML, CSS, Bootstrap, JavaScript, Vite, Node.js, Express, PHP, Go, PostgreSQL, Supabase
-
-**Tools:** VS Code, GitHub, Notion
 
 ## Open a channel
 
 [Email](mailto:anandhakaghibran14@gmail.com), [Instagram](https://instagram.com/bransipembaca) or [LinkedIn](https://www.linkedin.com/in/anandhaka-ghibran-mas-2407843a0)
-
-<sub>Theme inspired by <i>Omniscient Reader's Viewpoint</i>. All artwork here is original fan work.</sub>

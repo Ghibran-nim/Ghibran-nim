@@ -2,6 +2,7 @@
 // Nothing is written unless every request succeeds, so a bad run keeps the old data.
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { HIDDEN } from './config.mjs';
 
 const USER = process.env.PROFILE_USER || 'Ghibran-nim';
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -38,13 +39,22 @@ async function pages(url) {
   }
 }
 
+// Search sometimes times out on GitHub's side and returns part of the answer; asking again usually completes it.
+async function search(url) {
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const res = await get(url);
+    if (!res.incomplete_results) return res;
+    await new Promise((done) => setTimeout(done, attempt * 3000));
+  }
+  throw new Error('GitHub search kept returning incomplete results');
+}
+
 // Public repositories owned by other people that contain this user's commits.
 // GitHub search returns at most 1,000 commits, newest first.
 async function collaborations() {
   const found = new Map();
   for (let page = 1; page <= 10; page++) {
-    const res = await get(`https://api.github.com/search/commits?q=author:${USER}&sort=author-date&per_page=100&page=${page}`);
-    if (res.incomplete_results) throw new Error('GitHub search returned incomplete results');
+    const res = await search(`https://api.github.com/search/commits?q=author:${USER}&sort=author-date&per_page=100&page=${page}`);
     for (const { repository: r } of res.items)
       if (!r.fork && r.owner.login !== USER) found.set(r.full_name, r);
     if (res.items.length < 100) break;
@@ -115,7 +125,7 @@ async function main() {
   for (let y = Number(born.slice(0, 4)); y <= Number(today.slice(0, 4)); y++) years.push(y);
   const [yearHtml, repos] = await Promise.all([
     Promise.all(years.map((y) => get(`${calendar}?from=${y}-01-01&to=${y}-12-31`, { json: false }))),
-    Promise.all([...ownRepos, ...teamRepos].map(async (r) => {
+    Promise.all([...ownRepos, ...teamRepos].filter((r) => !HIDDEN.includes(r.name)).map(async (r) => {
       const name = r.owner.login === USER ? r.name : r.full_name;
       const [languages, commits] = await Promise.all([
         get(r.languages_url),
