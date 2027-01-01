@@ -1,17 +1,17 @@
 {
  "user": "Ghibran-nim",
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "since": "2025-12-10",
  "totals": {
-  "commits": 191,
-  "contributionsLastYear": 387,
-  "activeDays": 58
+  "commits": 197,
+  "contributionsLastYear": 394,
+  "activeDays": 59
  },
  "streak": {
   "current": {
-   "days": 4,
+   "days": 5,
    "start": "2026-12-28",
-   "end": "2026-12-31"
+   "end": "2027-01-01"
   },
   "longest": {
    "days": 8,
@@ -23,22 +23,22 @@
   {
    "name": "Python",
    "repos": 6,
-   "bytes": 345641
+   "bytes": 369909
   },
   {
    "name": "HTML",
    "repos": 6,
-   "bytes": 170891
+   "bytes": 170747
   },
   {
    "name": "JavaScript",
    "repos": 4,
-   "bytes": 555712
+   "bytes": 565250
   },
   {
    "name": "CSS",
    "repos": 3,
-   "bytes": 101330
+   "bytes": 102603
   },
   {
    "name": "PLpgSQL",
@@ -53,12 +53,12 @@
   {
    "name": "PowerShell",
    "repos": 1,
-   "bytes": 1596
+   "bytes": 1849
   },
   {
    "name": "Dockerfile",
    "repos": 1,
-   "bytes": 586
+   "bytes": 764
   }
  ],
  "repos": [
@@ -67,23 +67,23 @@
    "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-",
    "description": null,
    "fork": false,
-   "pushed": "2026-12-30",
+   "pushed": "2027-01-01",
    "languages": {
-    "Python": 136758,
-    "JavaScript": 46819,
-    "CSS": 16003,
-    "PowerShell": 1596,
-    "HTML": 683,
-    "Dockerfile": 586
+    "Python": 161026,
+    "JavaScript": 56357,
+    "CSS": 17276,
+    "PowerShell": 1849,
+    "Dockerfile": 764,
+    "HTML": 539
    },
-   "commits": 5
+   "commits": 11
   },
   {
    "name": "Ghibran-nim",
    "url": "https://github.com/Ghibran-nim/Ghibran-nim",
    "description": null,
    "fork": false,
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "languages": {
     "JavaScript": 25308
    },
@@ -1827,9 +1827,61 @@
   {
    "date": "2026-12-31",
    "count": 25
+  },
+  {
+   "date": "2027-01-01",
+   "count": 7
   }
  ],
  "commits": [
+  {
+   "sha": "155a6282df1ef593468837d8993a38d5dc2257bf",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/155a6282df1ef593468837d8993a38d5dc2257bf",
+   "at": "2027-01-01T11:20:57Z",
+   "date": "2027-01-01",
+   "message": "Kembalikan antarmuka sebelumnya dengan nama antinyawit, akun admin, dan ekspor"
+  },
+  {
+   "sha": "212cf97d35d63452708e00bee85165bb9756e9d6",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/212cf97d35d63452708e00bee85165bb9756e9d6",
+   "at": "2027-01-01T10:58:52Z",
+   "date": "2027-01-01",
+   "message": "Lebarkan batang pembanding di layar laptop"
+  },
+  {
+   "sha": "48e74a835639252070bb8a057655831caa0b250c",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/48e74a835639252070bb8a057655831caa0b250c",
+   "at": "2027-01-01T10:09:12Z",
+   "date": "2027-01-01",
+   "message": "Siapkan pemakaian sungguhan: admin, keamanan akun, ekspor, deploy, dan logo baru"
+  },
+  {
+   "sha": "71af5d57f8c9fd4b8ef5e337a7739274a9a6ea5d",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/71af5d57f8c9fd4b8ef5e337a7739274a9a6ea5d",
+   "at": "2027-01-01T09:49:15Z",
+   "date": "2027-01-01",
+   "message": "Sesuaikan skenario demo dengan nama tombol baru"
+  },
+  {
+   "sha": "c46e546d00f503f31f7da5a1271e2bb6282ae31f",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/c46e546d00f503f31f7da5a1271e2bb6282ae31f",
+   "at": "2027-01-01T09:49:01Z",
+   "date": "2027-01-01",
+   "message": "Rombak antarmuka berdasarkan riset produk rujukan"
+  },
+  {
+   "sha": "b1314957e57afcef9b0895dda24ad8733da048e8",
+   "repo": "antiMBD-Makan-Budget-Diam-diam-",
+   "url": "https://github.com/Ghibran-nim/antiMBD-Makan-Budget-Diam-diam-/commit/b1314957e57afcef9b0895dda24ad8733da048e8",
+   "at": "2027-01-01T07:29:32Z",
+   "date": "2027-01-01",
+   "message": "Ganti nama aplikasi menjadi antinyawit"
+  },
   {
    "sha": "f77d92f18aa6d4a3763a607b25e89829924b3823",
    "repo": "Ghibran-nim",
